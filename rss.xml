@@ -7,8 +7,15 @@
     <generator>Hugo</generator>
     <language>zh-cn</language>
     <managingEditor>揽宝.复盘 | 揽宝投研</managingEditor>
-    <lastBuildDate>Mon, 30 Nov 2026 19:41:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:41:00 +0800</lastBuildDate>
     <atom:link href="https://ten2net.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>12月1日A股复盘：普跌退潮，别抢反弹</title>
+      <link>https://ten2net.github.io/post/2026-12-01-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</link>
+      <pubDate>Tue, 01 Dec 2026 19:41:00 +0800</pubDate>
+      <guid>https://ten2net.github.io/post/2026-12-01-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</guid>
+      <description>涨停池较上个交易日收缩，涨停样本收益中位转弱、低位晋级偏冷、炸板与深跌转差；宽度样本跌多涨少，盘口按退潮定性。</description><category>每日复盘</category>
+    </item>
     <item>
       <title>11月30日A股复盘：普涨发酵，看信号</title>
       <link>https://ten2net.github.io/post/2026-11-30-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</link>
@@ -141,13 +148,6 @@
       <pubDate>Fri, 06 Nov 2026 17:26:00 +0800</pubDate>
       <guid>https://ten2net.github.io/post/2026-11-06-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</guid>
       <description>样本限于编辑归因覆盖且非公司确认的当日涨停、昨日涨停样本与宽度统计，不代表全市场。东方标签、光伏设备与电力样本居前，行业分类不等同概念主线；涨停池收缩、宽度偏弱、中位反馈偏负支持退潮，无法判定多方或空方获胜。</description><category>每日复盘</category>
-    </item>
-    <item>
-      <title>11月5日个股普涨：退潮未完，别急着抢反弹</title>
-      <link>https://ten2net.github.io/post/2026-11-05-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</link>
-      <pubDate>Thu, 05 Nov 2026 21:20:00 +0800</pubDate>
-      <guid>https://ten2net.github.io/post/2026-11-05-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</guid>
-      <description>取分化退潮：相对读数转弱、涨停池收缩、炸板率抬升；昨日涨停池样本收益偏正、少量深跌且全市场跌停池未见样本。样本口径不同，昨日涨停池样本不代表全市场，不判定方向胜负。</description><category>每日复盘</category>
     </item>
   </channel>
 </rss>

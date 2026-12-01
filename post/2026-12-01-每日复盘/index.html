@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    
+    <script>
+    (function() {
+        
+        
+        const autoTheme = false;
+        if (autoTheme) {
+            document.documentElement.setAttribute('data-auto-theme', 'true');
+        }
+
+        const theme = localStorage.getItem('cleanwhite-theme') ||
+                      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+    })();
+    </script>
+
+    <meta property="og:site_name" content="揽宝.复盘">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:image" content="https://ten2net.github.io/cards/2026-12-01.png">
+    <meta property="twitter:image" content="https://ten2net.github.io/cards/2026-12-01.png" />
+    <meta name="title" content="12月1日A股复盘：普跌退潮，别抢反弹" />
+    <meta property="og:title" content="12月1日A股复盘：普跌退潮，别抢反弹" />
+    <meta property="twitter:title" content="12月1日A股复盘：普跌退潮，别抢反弹" />
+    <meta name="description" content="涨停池较上个交易日收缩，涨停样本收益中位转弱、低位晋级偏冷、炸板与深跌转差；宽度样本跌多涨少，盘口按退潮定性。">
+    <meta property="og:description" content="涨停池较上个交易日收缩，涨停样本收益中位转弱、低位晋级偏冷、炸板与深跌转差；宽度样本跌多涨少，盘口按退潮定性。" />
+    <meta property="twitter:description" content="涨停池较上个交易日收缩，涨停样本收益中位转弱、低位晋级偏冷、炸板与深跌转差；宽度样本跌多涨少，盘口按退潮定性。" />
+    <meta property="og:url" content="https://ten2net.github.io/post/2026-12-01-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/" />
+    <meta property="twitter:card" content="summary_large_image" /><meta property="article:published_time" content="2026-12-01T19:41:00+08:00">
+    <meta property="article:modified_time" content="2026-12-01T19:41:00+08:00"><meta property="article:tag" content="每日复盘">
+    
+
+    <meta name="keyword"  content="A股,每日复盘,涨停,连板,情绪周期,复盘报告,揽宝投研">
+    <link rel="shortcut icon" href="/img/favicon.ico"><title>12月1日A股复盘：普跌退潮，别抢反弹 | 揽宝.复盘</title>
+
+    <link rel="canonical" href="/post/2026-12-01-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/">
+
+    
+    <link rel="alternate" type="application/rss+xml" title="揽宝.复盘 (RSS)" href="https://ten2net.github.io/rss.xml">
+    <link rel="alternate" type="application/atom+xml" title="揽宝.复盘 (Atom)" href="https://ten2net.github.io/atom.xml">
+    <link rel="alternate" type="application/rss+xml" title="揽宝.复盘 (RSS, 默认)" href="https://ten2net.github.io/index.xml">
+
+    
+
+    
+    <link rel="stylesheet" href="/css/bootstrap.min.css">
+
+    
+    <link rel="stylesheet" href="/css/hugo-theme-cleanwhite.css">
+
+    
+    <link rel="stylesheet" href="/css/theme-variables.css">
+
+    
+    <link rel="stylesheet" href="/css/zanshang.min.css">
+
+    
+    <link rel="stylesheet" href="/css/font-awesome.all.min.css">
+
+    
+    
+    
+    <link rel="stylesheet" href="https://ten2net.github.io/css/astock.css">
+
+    
+    <script src="/js/jquery.min.js"></script>
+
+    
+    <script src="/js/bootstrap.min.js"></script>
+
+    
+    <script src="/js/hux-blog.min.js"></script>
+
+    
+    <script src="/js/lazysizes.min.js"></script>
+
+    
+    
+
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://ten2net.github.io/cards/2026-12-01.png"},"name":"揽宝.复盘","url":"https://ten2net.github.io/"},"dateModified":"2026-12-01T19:41:00+08:00","datePublished":"2026-12-01T19:41:00+08:00","description":"涨停池较上个交易日收缩，涨停样本收益中位转弱、低位晋级偏冷、炸板与深跌转差；宽度样本跌多涨少，盘口按退潮定性。","headline":"12月1日A股复盘：普跌退潮，别抢反弹","image":"https://ten2net.github.io/cards/2026-12-01.png","inLanguage":"zh-CN","keywords":"每日复盘","mainEntityOfPage":{"@id":"https://ten2net.github.io/post/2026-12-01-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/","@type":"WebPage"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://ten2net.github.io/cards/2026-12-01.png"},"name":"揽宝.复盘","url":"https://ten2net.github.io/"},"url":"https://ten2net.github.io/post/2026-12-01-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/"}</script>
+</head>
+
+
+
+
+
+<nav class="navbar navbar-default navbar-custom navbar-fixed-top">
+
+    <div class="container-fluid">
+        
+        <div class="navbar-header page-scroll">
+            <button type="button" class="navbar-toggle">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <a class="navbar-brand" href="/"><span class="brand-mark">揽宝<i class="brand-dot">.</i>复盘</span></a>
+        </div>
+
+        
+        
+        <div id="huxblog_navbar">
+            <div class="navbar-collapse">
+                <ul class="nav navbar-nav navbar-right">
+                    <li>
+                        <a href="/">All Posts</a>
+                    </li>
+                    
+                        
+                    
+
+		    
+                        <li><a href="https://www.luckybrother.cc/">市场热力图</a></li>
+                    
+                        <li><a href="https://etf.luckybrother.cc/">ETF热力图</a></li>
+                    
+                        <li><a href="https://q.luckybrother.cc/">LGBM量化</a></li>
+                    
+                        <li><a href="/post/">复盘</a></li>
+                    
+                        <li><a href="/tags/">标签</a></li>
+                    
+                        <li><a href="https://a.luckybrother.cc/first-board">揽宝投研v1</a></li>
+                    
+                        <li><a href="https://a2.luckybrother.cc/watch">揽宝投研v2</a></li>
+                    
+                        <li><a href="/about/">我是谁</a></li>
+                    
+		            <li>
+                        <a href="/search"><i class="fa fa-search"></i></a>
+		           </li>
+                    
+		            <li>
+                        <a href="#" id="theme-toggle" title="Toggle dark mode" style="opacity: 0;">
+                            <i class="fa fa-moon"></i>
+                            <i class="fa fa-sun" style="display: none;"></i>
+                        </a>
+		           </li>
+                    <script>
+                    (function() {
+                        
+                        var theme = localStorage.getItem('cleanwhite-theme') ||
+                                      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+                        var toggleBtn = document.getElementById('theme-toggle');
+                        if (toggleBtn) {
+                            var moonIcon = toggleBtn.querySelector('.fa-moon');
+                            var sunIcon = toggleBtn.querySelector('.fa-sun');
+
+                            if (theme === 'dark') {
+                                if (moonIcon) moonIcon.style.display = 'none';
+                                if (sunIcon) sunIcon.style.display = 'inline';
+                                toggleBtn.setAttribute('title', 'Switch to light mode');
+                            } else {
+                                if (moonIcon) moonIcon.style.display = 'inline';
+                                if (sunIcon) sunIcon.style.display = 'none';
+                                toggleBtn.setAttribute('title', 'Switch to dark mode');
+                            }
+
+                            
+                            requestAnimationFrame(function() {
+                                toggleBtn.style.transition = 'opacity 0.2s ease';
+                                toggleBtn.style.opacity = '1';
+                            });
+                        }
+                    })();
+                    </script>
+                    
+                </ul>
+            </div>
+        </div>
+        
+    </div>
+    
+</nav>
+<script>
+    
+    
+    
+    var $body   = document.body;
+    var $toggle = document.querySelector('.navbar-toggle');
+    var $navbar = document.querySelector('#huxblog_navbar');
+    var $collapse = document.querySelector('.navbar-collapse');
+
+    $toggle.addEventListener('click', handleMagic)
+    function handleMagic(e){
+        if ($navbar.className.indexOf('in') > 0) {
+        
+            $navbar.className = " ";
+            
+            setTimeout(function(){
+                
+                if($navbar.className.indexOf('in') < 0) {
+                    $collapse.style.height = "0px"
+                }
+            },400)
+        }else{
+        
+            $collapse.style.height = "auto"
+            $navbar.className += " in";
+        }
+    }
+
+    
+    document.addEventListener('DOMContentLoaded', function() {
+        var navLinks = document.querySelectorAll('.navbar-collapse a');
+        navLinks.forEach(function(link) {
+            link.addEventListener('click', function() {
+                if ($navbar.className.indexOf('in') > 0) {
+                    
+                    $navbar.className = " ";
+                    setTimeout(function(){
+                        if($navbar.className.indexOf('in') < 0) {
+                            $collapse.style.height = "0px"
+                        }
+                    },400)
+                }
+            });
+        });
+    });
+</script>
+
+
+
+<header class="intro-header" style="background-image: url('/img/home-bg.jpg')">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1 ">
+                <div class="site-heading">
+                    <h1><span class="brand-mark">揽宝<i class="brand-dot">.</i>复盘</span> </h1>
+                    
+		    <span class="subheading">公开数据与程序计算，复盘每一个交易日</span>
+                </div>
+            </div>
+        </div>
+    </div>
+<div class="va-risk" role="note">
+    <span class="va-risk-badge">风险提示</span>
+    本博客相关内容只是用来观察市场情绪，不构成投资建议；仅用于研究学习，提高市场认知能力。相关个股内容绝非推荐买卖！
+</div>
+
+</header>
+
+
+
+
+<article>
+    <div class="container">
+        <div class="row">
+            
+            <div class="
+            col-lg-8 col-lg-offset-1
+            col-md-8 col-md-offset-1
+            col-sm-12
+            col-xs-12
+            post-container">
+            
+                <section class="va-follow"><div class="va-follow-copy"><p class="va-follow-h">关注「揽宝投研」公众号</p><p class="va-follow-p">每个交易日收盘后，用公开数据复盘 A 股：涨跌分布、资金流向、龙虎榜与题材线索都沿着证据链整理。</p><p class="va-follow-p va-follow-cta">扫码获取每日复盘，一起用数据说话。这里不荐股、不预测涨跌、不构成投资建议。</p></div><img class="va-follow-qr" src="/img/lanbao.png" alt="揽宝投研公众号二维码" loading="lazy"></section>
+<section class="va-panel va-lead"><p class="va-leadline">涨停池较上个交易日收缩，涨停样本收益中位转弱、低位晋级偏冷、炸板与深跌转差；宽度样本跌多涨少，盘口按退潮定性。</p><div class="va-grid"><div class="va-stat"><p class="va-stat-k">情绪档位</p><p class="va-stat-v">退潮</p><p class="va-stat-s">分析框架，不是客观事实</p></div><div class="va-stat"><p class="va-stat-k">涨跌家数</p><p class="va-stat-v">1519 / 3631</p><p class="va-stat-s">上涨占比 29.5% · 全 A 5573 只</p></div><div class="va-stat"><p class="va-stat-k">昨日涨停今日表现</p><p class="va-stat-v">0.35%</p><p class="va-stat-s">中位数 -0.17% · 翻红率 48.2%</p></div><div class="va-stat"><p class="va-stat-k">昨日涨停今日晋级</p><p class="va-stat-v">8.8%</p><p class="va-stat-s">昨日 210 只 → 今日涨停 20 只 · 最高 5 板</p></div></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>先说结论：今天怎么看、该盯什么</h2></div><div class="va-panel post-content"><div class="va-table-wrap"><table class="va-table"><thead><tr><th>问题</th><th>答案</th><th>依据</th></tr></thead><tbody><tr><td class="va-tier">今天怎么看</td><td>退潮</td><td>情绪档位「退潮」，上涨占比 29.5%</td></tr><tr><td class="va-tier">昨日强势股反馈</td><td>转弱</td><td>昨日涨停样本今日中位 -0.17%，翻红率 48.2%</td></tr><tr><td class="va-tier">接力强不强</td><td>偏弱</td><td>整体晋级率 8.8%（20/226）</td></tr><tr><td class="va-tier">接下来怎么办</td><td>别抢反弹</td><td>下面是可对照的验证条件，出现才谈延续，未出现就是反证</td></tr></tbody></table></div></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>观察清单：几个条件，逐日对照</h2></div><div class="va-panel post-content"><div class="va-table-wrap"><table class="va-table"><thead><tr><th>盯什么</th><th>看什么变化</th><th>说明</th></tr></thead><tbody><tr><td class="va-tier">涨停家数</td><td>下降</td><td>若涨停家数低于有效基准并继续下行，支持收缩延续；若回到基准附近或上方，则构成反证。</td></tr><tr><td class="va-tier">1进2晋级率</td><td>下降</td><td>若低位晋级率低于基准并继续下行，支持接力偏冷；若修复到基准附近或上方，则反证。</td></tr><tr><td class="va-tier">昨日涨停样本中位表现</td><td>下降</td><td>若涨停样本表现中位数低于基准并继续下行，支持退潮；若回升则反证。</td></tr><tr><td class="va-tier">炸板率</td><td>上升</td><td>若炸板比例高于基准并继续上行，支持分歧扩大；若回落则反证。</td></tr></tbody></table></div><p class="va-table-note">这是验证条件，不是涨跌预测，也不构成操作建议。</p></div></section>
+<p class="va-foot-note">揽宝投研 只客观呈现公开数据与榜单，不推荐个股、不预测涨跌、不构成投资建议。</p><p class="va-foot-note"><strong class="va-risk-tag" style="color:#e8710a;font-size:17px;font-weight:bold;">风险警示：</strong>模型输出可能出错，请沿证据链自行核实并独立决策，风险自担。</p>
+<section class="va-sec"><div class="va-sec-h"><h2>涨跌分布</h2><span>全市场按涨跌幅分档，横轴自跌至涨、涨红跌绿</span></div><div class="va-panel post-content"><div class="va-hist"><span class="va-hist-row va-hist-down" title="跌停：39 只"><em>跌停</em><i class="va-hist-track"><i class="va-hist-fill" style="width:4.0%"></i></i><b>39</b></span><span class="va-hist-row va-hist-down" title="&lt;-9%：9 只"><em>&lt;-9%</em><i class="va-hist-track"><i class="va-hist-fill" style="width:0.9%"></i></i><b>9</b></span><span class="va-hist-row va-hist-down" title="-9~-8：22 只"><em>-9~-8</em><i class="va-hist-track"><i class="va-hist-fill" style="width:2.3%"></i></i><b>22</b></span><span class="va-hist-row va-hist-down" title="-8~-7：36 只"><em>-8~-7</em><i class="va-hist-track"><i class="va-hist-fill" style="width:3.7%"></i></i><b>36</b></span><span class="va-hist-row va-hist-down" title="-7~-6：88 只"><em>-7~-6</em><i class="va-hist-track"><i class="va-hist-fill" style="width:9.0%"></i></i><b>88</b></span><span class="va-hist-row va-hist-down" title="-6~-5：160 只"><em>-6~-5</em><i class="va-hist-track"><i class="va-hist-fill" style="width:16.4%"></i></i><b>160</b></span><span class="va-hist-row va-hist-down" title="-5~-4：293 只"><em>-5~-4</em><i class="va-hist-track"><i class="va-hist-fill" style="width:30.1%"></i></i><b>293</b></span><span class="va-hist-row va-hist-down" title="-4~-3：548 只"><em>-4~-3</em><i class="va-hist-track"><i class="va-hist-fill" style="width:56.3%"></i></i><b>548</b></span><span class="va-hist-row va-hist-down" title="-3~-2：730 只"><em>-3~-2</em><i class="va-hist-track"><i class="va-hist-fill" style="width:75.0%"></i></i><b>730</b></span><span class="va-hist-row va-hist-down" title="-2~-1：973 只"><em>-2~-1</em><i class="va-hist-track"><i class="va-hist-fill" style="width:100.0%"></i></i><b>973</b></span><span class="va-hist-row va-hist-down" title="-1~-0.5：581 只"><em>-1~-0.5</em><i class="va-hist-track"><i class="va-hist-fill" style="width:59.7%"></i></i><b>581</b></span><span class="va-hist-row va-hist-down" title="-0.5~0：425 只"><em>-0.5~0</em><i class="va-hist-track"><i class="va-hist-fill" style="width:43.7%"></i></i><b>425</b></span><span class="va-hist-row va-hist-up" title="平：489 只"><em>平</em><i class="va-hist-track"><i class="va-hist-fill" style="width:50.3%"></i></i><b>489</b></span><span class="va-hist-row va-hist-up" title="0~0.5：382 只"><em>0~0.5</em><i class="va-hist-track"><i class="va-hist-fill" style="width:39.3%"></i></i><b>382</b></span><span class="va-hist-row va-hist-up" title="0.5~1：343 只"><em>0.5~1</em><i class="va-hist-track"><i class="va-hist-fill" style="width:35.3%"></i></i><b>343</b></span><span class="va-hist-row va-hist-up" title="1~2：131 只"><em>1~2</em><i class="va-hist-track"><i class="va-hist-fill" style="width:13.5%"></i></i><b>131</b></span><span class="va-hist-row va-hist-up" title="2~3：90 只"><em>2~3</em><i class="va-hist-track"><i class="va-hist-fill" style="width:9.2%"></i></i><b>90</b></span><span class="va-hist-row va-hist-up" title="3~4：48 只"><em>3~4</em><i class="va-hist-track"><i class="va-hist-fill" style="width:4.9%"></i></i><b>48</b></span><span class="va-hist-row va-hist-up" title="4~5：36 只"><em>4~5</em><i class="va-hist-track"><i class="va-hist-fill" style="width:3.7%"></i></i><b>36</b></span><span class="va-hist-row va-hist-up" title="5~6：25 只"><em>5~6</em><i class="va-hist-track"><i class="va-hist-fill" style="width:2.6%"></i></i><b>25</b></span><span class="va-hist-row va-hist-up" title="6~7：18 只"><em>6~7</em><i class="va-hist-track"><i class="va-hist-fill" style="width:1.8%"></i></i><b>18</b></span><span class="va-hist-row va-hist-up" title="7~8：10 只"><em>7~8</em><i class="va-hist-track"><i class="va-hist-fill" style="width:1.0%"></i></i><b>10</b></span><span class="va-hist-row va-hist-up" title="8~9：4 只"><em>8~9</em><i class="va-hist-track"><i class="va-hist-fill" style="width:0.4%"></i></i><b>4</b></span><span class="va-hist-row va-hist-up" title="&gt;9%：93 只"><em>&gt;9%</em><i class="va-hist-track"><i class="va-hist-fill" style="width:9.6%"></i></i><b>93</b></span></div><p class="va-mini">全市场 5573 只（含北交所）按涨跌幅自上而下分档，越往下涨幅越大；柱长为该档家数，同一标尺可直接比对。来源 Tushare 当日日线，与盘面上东财口径可能差几只。</p></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>市场广度</h2><span>涨跌家数、大涨大跌、成交额与两个板位的涨停跌停</span></div><div class="va-panel post-content"><div class="va-grid va-grid-wide"><div class="va-stat"><p class="va-stat-k">上涨 / 下跌</p><p class="va-stat-v flat"><span class="up">1519</span> / <span class="down">3631</span></p><p class="va-stat-s">平盘 143 · 上涨占比 29.5% · 全 A 5573 只</p></div><div class="va-stat"><p class="va-stat-k">涨超 5% / 跌超 5%</p><p class="va-stat-v flat"><span class="up">186</span> / <span class="down">354</span></p><p class="va-stat-s">大涨大跌家数；跌超 5% 多说明亏钱面广</p></div><div class="va-stat"><p class="va-stat-k">两市成交额</p><p class="va-stat-v flat">18,996 亿</p><p class="va-stat-s">当日两市合计成交额</p></div><div class="va-stat"><p class="va-stat-k">10cm 涨停 / 跌停</p><p class="va-stat-v flat"><span class="up">60</span> / <span class="down">16</span></p><p class="va-stat-s">炸板 29 只</p></div><div class="va-stat"><p class="va-stat-k">20cm 涨停 / 跌停</p><p class="va-stat-v flat"><span class="up">4</span> / <span class="down">0</span></p><p class="va-stat-s">炸板 8 只</p></div><div class="va-stat"><p class="va-stat-k">情绪周期</p><p class="va-stat-v flat">37.2%</p><p class="va-stat-s">窗口内相对分 · 转强 · 9 日窗口；是相对读数，不是绝对高低</p></div></div><p class="va-mini">涨跌家数是沪深 A 股口径（可能剔除北交所），分布口径见报告来源说明；两种范围不要混用分母。</p></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>较前一交易日</h2><span>五个关键读数对比昨日，箭头是情绪变热还是变冷；分位是同口径近 60 日排名</span></div><div class="va-panel post-content"><div class="va-grid va-grid-wide"><div class="va-stat"><p class="va-stat-k">涨停家数</p><p class="va-stat-v flat"><span class="down">65家</span> <span class="va-arrow down">▼</span></p><p class="va-stat-s">前日 226家 → 65家 · 近 60 日 66% 分位</p></div><div class="va-stat"><p class="va-stat-k">赚钱效应中位数</p><p class="va-stat-v flat"><span class="down">-0.17%</span> <span class="va-arrow down">▼</span></p><p class="va-stat-s">前日 +9.11% → -0.17% · 近 60 日 41% 分位</p></div><div class="va-stat"><p class="va-stat-k">1进2 晋级率</p><p class="va-stat-v flat"><span class="down">8%</span> <span class="va-arrow down">▼</span></p><p class="va-stat-s">前日 35% → 8% · 近 60 日 10% 分位</p></div><div class="va-stat"><p class="va-stat-k">炸板率</p><p class="va-stat-v flat"><span class="down">37%</span> <span class="va-arrow down">▼</span></p><p class="va-stat-s">前日 13% → 37% · 近 60 日 59% 分位</p></div><div class="va-stat"><p class="va-stat-k">跌超5%家数</p><p class="va-stat-v flat"><span class="down">24家</span> <span class="va-arrow down">▼</span></p><p class="va-stat-s">前日 0家 → 24家 · 近 60 日 100% 分位</p></div></div></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>昨日强势股反馈</h2><span>昨日涨停样本按昨日板位 × 今日结果的人数分布，晋级率单独一列</span></div><div class="va-panel post-content"><div class="va-table-wrap"><table class="va-table"><thead><tr><th>昨日板位</th><th>样本</th><th>晋级涨停</th><th>收红</th><th>小跌</th><th>跌超5%</th><th>跌停</th><th>晋级率</th></tr></thead><tbody><tr><td class="va-tier">5板</td><td class="va-num">1</td><td class="va-cell up" title="5板 · 晋级涨停：0 只">0<span class="va-cell-bar" style="width:0%"></span></td><td class="va-cell up" title="5板 · 收红：0 只">0<span class="va-cell-bar" style="width:0%"></span></td><td class="va-cell " title="5板 · 小跌：1 只">1<span class="va-cell-bar" style="width:100%"></span></td><td class="va-cell down" title="5板 · 跌超5%：0 只">0<span class="va-cell-bar" style="width:0%"></span></td><td class="va-cell down" title="5板 · 跌停：0 只">0<span class="va-cell-bar" style="width:0%"></span></td><td class="va-num mono">0.0%</td></tr><tr><td class="va-tier">4板</td><td class="va-num">1</td><td class="va-cell up" title="4板 · 晋级涨停：1 只">1<span class="va-cell-bar" style="width:100%"></span></td><td class="va-cell up" title="4板 · 收红：0 只">0<span class="va-cell-bar" style="width:0%"></span></td><td class="va-cell " title="4板 · 小跌：0 只">0<span class="va-cell-bar" style="width:0%"></span></td><td class="va-cell down" title="4板 · 跌超5%：0 只">0<span class="va-cell-bar" style="width:0%"></span></td><td class="va-cell down" title="4板 · 跌停：0 只">0<span class="va-cell-bar" style="width:0%"></span></td><td class="va-num mono">100.0%</td></tr><tr><td class="va-tier">3板</td><td class="va-num">10</td><td class="va-cell up" title="3板 · 晋级涨停：3 只">3<span class="va-cell-bar" style="width:30%"></span></td><td class="va-cell up" title="3板 · 收红：3 只">3<span class="va-cell-bar" style="width:30%"></span></td><td class="va-cell " title="3板 · 小跌：3 只">3<span class="va-cell-bar" style="width:30%"></span></td><td class="va-cell down" title="3板 · 跌超5%：1 只">1<span class="va-cell-bar" style="width:10%"></span></td><td class="va-cell down" title="3板 · 跌停：0 只">0<span class="va-cell-bar" style="width:0%"></span></td><td class="va-num mono">30.0%</td></tr><tr><td class="va-tier">2板</td><td class="va-num">132</td><td class="va-cell up" title="2板 · 晋级涨停：11 只">11<span class="va-cell-bar" style="width:8%"></span></td><td class="va-cell up" title="2板 · 收红：67 只">67<span class="va-cell-bar" style="width:51%"></span></td><td class="va-cell " title="2板 · 小跌：49 只">49<span class="va-cell-bar" style="width:37%"></span></td><td class="va-cell down" title="2板 · 跌超5%：4 只">4<span class="va-cell-bar" style="width:3%"></span></td><td class="va-cell down" title="2板 · 跌停：1 只">1<span class="va-cell-bar" style="width:1%"></span></td><td class="va-num mono">8.3%</td></tr><tr><td class="va-tier">首板</td><td class="va-num">80</td><td class="va-cell up" title="首板 · 晋级涨停：6 只">6<span class="va-cell-bar" style="width:8%"></span></td><td class="va-cell up" title="首板 · 收红：17 只">17<span class="va-cell-bar" style="width:21%"></span></td><td class="va-cell " title="首板 · 小跌：39 只">39<span class="va-cell-bar" style="width:49%"></span></td><td class="va-cell down" title="首板 · 跌超5%：16 只">16<span class="va-cell-bar" style="width:20%"></span></td><td class="va-cell down" title="首板 · 跌停：2 只">2<span class="va-cell-bar" style="width:2%"></span></td><td class="va-num mono">7.5%</td></tr></tbody></table></div><p class="va-table-note">样本 224 只，覆盖 100.0%；涨跌幅取昨日强势股当日记录；晋级以本次东财涨停池成员为准。记录不含昨日炸板股，故缺「昨日炸板」这一档。</p></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>赚钱效应与亏钱效应</h2><span>昨日涨停今天的表现、连板溢价、封板质量；跌超家数只看昨日强势样本</span></div><div class="va-panel post-content"><div class="va-grid va-grid-wide"><div class="va-stat"><p class="va-stat-k">赚钱效应 · 平均</p><p class="va-stat-v flat"><span class="up">+0.35%</span></p><p class="va-stat-s">中位数 -0.17% · 翻红率 48.2% · 样本 224 只</p></div><div class="va-stat"><p class="va-stat-k">亏钱效应 · 昨日强势股</p><p class="va-stat-v flat"><span class="down">10.7%</span></p><p class="va-stat-s">跌超 5% 24 只 · 跌超 7% 13 只 · 跌停 3 只</p></div><div class="va-stat"><p class="va-stat-k">全市场跌停</p><p class="va-stat-v flat"><span class="down">16</span></p><p class="va-stat-s">最差 -13.28% · 样本 224 只</p></div><div class="va-stat"><p class="va-stat-k">连板溢价</p><p class="va-stat-v flat"><span class="up">+0.69%</span></p><p class="va-stat-s">中位 · 均值 +1.35% · 翻红 59.0% · 样本 144 只</p></div><div class="va-stat"><p class="va-stat-k">封板质量 · 未炸占比</p><p class="va-stat-v flat"><span class="up">63.1%</span></p><p class="va-stat-s">全天未炸 41 / 65 只 · 炸板 38 只 · 平均开板 2.06 次</p></div><div class="va-stat"><p class="va-stat-k">封板质量 · 曾开板</p><p class="va-stat-v flat"><span class="down">36.9%</span></p><p class="va-stat-s">尾盘回封 6 只 · 首封到收盘 25 秒口径</p></div></div></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>晋级率</h2><span>按板位分开读，不同板位不能相加</span></div><div class="va-panel post-content"><p class="va-mini">昨日涨停 210 只 → 今日涨停 65 只 · 最高 5 板</p><div class="va-table-wrap"><table class="va-table"><thead><tr><th>统计口径</th><th>昨日基数</th><th>今日再涨停</th><th>晋级率</th><th>强弱</th></tr></thead><tbody><tr><td class="va-tier">整体</td><td class="va-num">226</td><td class="va-num">20</td><td class="va-num mono">8.8%</td><td class="va-num"><span class="va-bar va-bar-down"><i style="width:9%"></i></span></td></tr><tr><td class="va-tier">1进2</td><td class="va-num">76</td><td class="va-num">4</td><td class="va-num mono">5.3%</td><td class="va-num"><span class="va-bar va-bar-down"><i style="width:5%"></i></span></td></tr><tr><td class="va-tier">2进3</td><td class="va-num">135</td><td class="va-num">11</td><td class="va-num mono">8.1%</td><td class="va-num"><span class="va-bar va-bar-down"><i style="width:8%"></i></span></td></tr><tr><td class="va-tier">3板以上晋级</td><td class="va-num">15</td><td class="va-num">5</td><td class="va-num mono">33.3%</td><td class="va-num"><span class="va-bar va-bar-up"><i style="width:33%"></i></span></td></tr><tr><td class="va-tier">10cm 板</td><td class="va-num">187</td><td class="va-num">20</td><td class="va-num mono">10.7%</td><td class="va-num"><span class="va-bar va-bar-down"><i style="width:11%"></i></span></td></tr><tr><td class="va-tier">20cm 板</td><td class="va-num">34</td><td class="va-num">1</td><td class="va-num mono">2.9%</td><td class="va-num"><span class="va-bar va-bar-down"><i style="width:3%"></i></span></td></tr></tbody></table></div><p class="va-table-note">晋级以本次涨停池成员为准；按板位分开读，不同板位的晋级不能相加。</p></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>梯队结构</h2><span>各板位家数是跨题材拼接，不断言同一题材内部有梯队</span></div><div class="va-panel post-content"><div class="va-ladder"><div class="va-col"><span class="va-col-n">6</span><span class="va-col-bar" style="height:55%"></span><span class="va-col-x">2 板</span></div><div class="va-col"><span class="va-col-n">11</span><span class="va-col-bar" style="height:100%"></span><span class="va-col-x">3 板</span></div><div class="va-col"><span class="va-col-n">3</span><span class="va-col-bar" style="height:27%"></span><span class="va-col-x">4 板</span></div><div class="va-col"><span class="va-col-n">1</span><span class="va-col-bar" style="height:9%"></span><span class="va-col-x">5 板</span></div></div><p class="va-mini">最高 5 板 · 板位结构是跨题材拼接，不代表同一题材内部有梯队</p></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>连板股</h2><span>板位、首封时间、所属题材、开板次数；非推荐</span></div><div class="va-panel post-content"><div class="va-table-wrap"><table class="va-table"><thead><tr><th>个股</th><th class="va-al-center">连板</th><th class="va-al-center">首封</th><th>板位标签</th><th>所属题材</th><th class="va-al-center">开板次数</th></tr></thead><tbody><tr><td><span class="va-tier"><span style="color:#1a73e8;font-weight:bold;">证通电子</span> <span class="va-mono dim">002197</span></span></td><td><span class="up">5 板</span></td><td>09:25:00</td><td>10天6板</td><td><span style="color:#e8710a;font-weight:bold;">华为昇腾</span></td><td>0</td></tr><tr><td><span class="va-tier"><span style="color:#1a73e8;font-weight:bold;">拓维信息</span> <span class="va-mono dim">002261</span></span></td><td><span class="up">4 板</span></td><td>09:25:00</td><td>4板</td><td><span style="color:#e8710a;font-weight:bold;">机器人</span></td><td>1</td></tr><tr><td><span class="va-tier"><span style="color:#1a73e8;font-weight:bold;">常山北明</span> <span class="va-mono dim">000158</span></span></td><td><span class="up">4 板</span></td><td>09:25:00</td><td>10天5板</td><td><span style="color:#e8710a;font-weight:bold;">华为昇腾</span></td><td>0</td></tr><tr><td><span class="va-tier"><span style="color:#1a73e8;font-weight:bold;">天创股份</span> <span class="va-mono dim">603608</span></span></td><td><span class="up">3 板</span></td><td>09:25:02</td><td>6天4板</td><td><span style="color:#e8710a;font-weight:bold;">人形机器人</span></td><td>0</td></tr><tr><td><span class="va-tier"><span style="color:#1a73e8;font-weight:bold;">蔚蓝生物</span> <span class="va-mono dim">603739</span></span></td><td><span class="up">3 板</span></td><td>09:25:02</td><td>3板</td><td><span style="color:#e8710a;font-weight:bold;">合成生物</span></td><td>0</td></tr><tr><td><span class="va-tier"><span style="color:#1a73e8;font-weight:bold;">先导基电</span> <span class="va-mono dim">600641</span></span></td><td><span class="up">3 板</span></td><td>09:30:02</td><td>3板</td><td><span style="color:#e8710a;font-weight:bold;">半导体设备</span></td><td>0</td></tr><tr><td><span class="va-tier"><span style="color:#1a73e8;font-weight:bold;">飞亚达</span> <span class="va-mono dim">000026</span></span></td><td><span class="up">3 板</span></td><td>09:30:54</td><td>7天4板</td><td><span style="color:#e8710a;font-weight:bold;">人形机器人</span></td><td>0</td></tr><tr><td><span class="va-tier"><span style="color:#1a73e8;font-weight:bold;">金海通</span> <span class="va-mono dim">603061</span></span></td><td><span class="up">3 板</span></td><td>09:32:55</td><td>3板</td><td><span style="color:#e8710a;font-weight:bold;">半导体设备</span></td><td>10</td></tr><tr><td><span class="va-tier"><span style="color:#1a73e8;font-weight:bold;">华懋科技</span> <span class="va-mono dim">603306</span></span></td><td><span class="up">3 板</span></td><td>09:35:17</td><td>3板</td><td><span style="color:#e8710a;font-weight:bold;">光模块</span></td><td>4</td></tr><tr><td><span class="va-tier"><span style="color:#1a73e8;font-weight:bold;">光迅科技</span> <span class="va-mono dim">002281</span></span></td><td><span class="up">3 板</span></td><td>09:36:39</td><td>3板</td><td><span style="color:#e8710a;font-weight:bold;">光模块</span></td><td>6</td></tr><tr><td><span class="va-tier"><span style="color:#1a73e8;font-weight:bold;">宁科生物</span> <span class="va-mono dim">600165</span></span></td><td><span class="up">2 板</span></td><td>09:30:02</td><td>2板</td><td><span style="color:#e8710a;font-weight:bold;">合成生物</span></td><td>0</td></tr><tr><td><span class="va-tier"><span style="color:#1a73e8;font-weight:bold;">金沃股份</span> <span class="va-mono dim">300984</span></span></td><td><span class="up">2 板</span></td><td>10:08:06</td><td>2板</td><td><span style="color:#e8710a;font-weight:bold;">人形机器人</span></td><td>20</td></tr></tbody></table></div><p class="va-table-note">共 27 只涨停样本里有 12 只连板；板与首封按当日涨停池，题材是同花顺市场叙事，不是核验过的因果。</p></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>炸板与封板结构</h2><span>封板率、炸板率、开板次数与尾盘回封</span></div><div class="va-panel post-content"><div class="va-grid va-grid-wide"><div class="va-stat"><p class="va-stat-k">封板率</p><p class="va-stat-v flat"><span class="up">41.5%</span></p><p class="va-stat-s">41 只全天未炸 / 共 65 只</p></div><div class="va-stat"><p class="va-stat-k">炸板率</p><p class="va-stat-v flat"><span class="down">36.9%</span></p><p class="va-stat-s">炸板 38 只 · 收盘回封 24 只</p></div><div class="va-stat"><p class="va-stat-k">平均开板次数</p><p class="va-stat-v flat">2.06</p><p class="va-stat-s">只统计摸到涨停又打开过的样本</p></div><div class="va-stat"><p class="va-stat-k">尾盘回封</p><p class="va-stat-v flat">6 只</p><p class="va-stat-s">收盘前重新封住的只数</p></div></div></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>题材结构与题材事件树</h2><span>行业口径与同花顺题材口径并列；事件树看昨日题材今天是否还在</span></div><div class="va-panel post-content"><p class="va-mini">行业集中度 6.2% · 39 个行业有涨停</p><div class="va-table-wrap"><table class="va-table"><thead><tr><th>行业</th><th>涨停</th><th>相对量</th><th>最高板</th><th>炸板</th><th>炸板率</th><th>首封</th></tr></thead><tbody><tr><td class="va-tier"><span style="color:#7b3fe4;font-weight:bold;">化学制品</span></td><td class="va-num mono">4</td><td class="va-num"><span class="va-bar va-bar-up"><i style="width:100%"></i></span></td><td class="va-num">3 板</td><td class="va-num up">1</td><td class="va-num mono">20.0%</td><td class="va-num mono">092502</td></tr><tr><td class="va-tier"><span style="color:#7b3fe4;font-weight:bold;">汽车零部</span></td><td class="va-num mono">4</td><td class="va-num"><span class="va-bar va-bar-up"><i style="width:100%"></i></span></td><td class="va-num">3 板</td><td class="va-num up">2</td><td class="va-num mono">33.3%</td><td class="va-num mono">093123</td></tr><tr><td class="va-tier"><span style="color:#7b3fe4;font-weight:bold;">小金属</span></td><td class="va-num mono">4</td><td class="va-num"><span class="va-bar va-bar-up"><i style="width:100%"></i></span></td><td class="va-num">1 板</td><td class="va-num up">1</td><td class="va-num mono">20.0%</td><td class="va-num mono">135433</td></tr><tr><td class="va-tier"><span style="color:#7b3fe4;font-weight:bold;">化学制药</span></td><td class="va-num mono">3</td><td class="va-num"><span class="va-bar va-bar-up"><i style="width:75%"></i></span></td><td class="va-num">3 板</td><td class="va-num down">4</td><td class="va-num mono">57.1%</td><td class="va-num mono">092500</td></tr><tr><td class="va-tier"><span style="color:#7b3fe4;font-weight:bold;">通信设备</span></td><td class="va-num mono">3</td><td class="va-num"><span class="va-bar va-bar-up"><i style="width:75%"></i></span></td><td class="va-num">3 板</td><td class="va-num down">3</td><td class="va-num mono">50.0%</td><td class="va-num mono">093639</td></tr><tr><td class="va-tier"><span style="color:#7b3fe4;font-weight:bold;">通用设备</span></td><td class="va-num mono">3</td><td class="va-num"><span class="va-bar va-bar-up"><i style="width:75%"></i></span></td><td class="va-num">2 板</td><td class="va-num down">2</td><td class="va-num mono">40.0%</td><td class="va-num mono">100806</td></tr><tr><td class="va-tier"><span style="color:#7b3fe4;font-weight:bold;">金属新材</span></td><td class="va-num mono">3</td><td class="va-num"><span class="va-bar va-bar-up"><i style="width:75%"></i></span></td><td class="va-num">1 板</td><td class="va-num up">1</td><td class="va-num mono">25.0%</td><td class="va-num mono">140718</td></tr><tr><td class="va-tier"><span style="color:#7b3fe4;font-weight:bold;">软件开发</span></td><td class="va-num mono">2</td><td class="va-num"><span class="va-bar va-bar-up"><i style="width:50%"></i></span></td><td class="va-num">4 板</td><td class="va-num down">2</td><td class="va-num mono">50.0%</td><td class="va-num mono">092500</td></tr></tbody></table></div><p class="va-table-note">涨停股按东财行业归类；炸板多说明封板不稳，不等于次日会跌。首封时间 HHMMSS。</p><p class="va-mini">封板时间分布：09:25-09:35 25 · 09:35-10:00 11 · 10:00-11:30 14 · 11:30-14:00 5 · 14:00-15:00 10（不含北交所）</p><p class="va-mini">题材树共 541 个题材标签，今日涨停覆盖 64/64 只</p><div class="va-table-wrap"><table class="va-table"><thead><tr><th>题材</th><th>跨日状态</th><th>涨停</th><th>相对量</th><th>炸板</th><th>延续率</th></tr></thead><tbody><tr><td class="va-tier"><span style="color:#e8710a;font-weight:bold;">稀土永磁</span></td><td><span class="va-pill down">昨日覆盖样本未见</span></td><td class="va-num mono">7</td><td class="va-num"><span class="va-bar va-bar-up"><i style="width:100%"></i></span></td><td class="va-num">0</td><td class="va-num mono">—</td></tr><tr><td class="va-tier"><span style="color:#e8710a;font-weight:bold;">人形机器人</span></td><td><span class="va-pill up">扩散中</span></td><td class="va-num mono">6</td><td class="va-num"><span class="va-bar va-bar-up"><i style="width:86%"></i></span></td><td class="va-num">2</td><td class="va-num mono">7.9%</td></tr><tr><td class="va-tier"><span style="color:#e8710a;font-weight:bold;">机器人</span></td><td><span class="va-pill up">扩散中</span></td><td class="va-num mono">5</td><td class="va-num"><span class="va-bar va-bar-up"><i style="width:71%"></i></span></td><td class="va-num">1</td><td class="va-num mono">10.0%</td></tr><tr><td class="va-tier"><span style="color:#e8710a;font-weight:bold;">合成生物</span></td><td><span class="va-pill up">扩散中</span></td><td class="va-num mono">5</td><td class="va-num"><span class="va-bar va-bar-up"><i style="width:71%"></i></span></td><td class="va-num">0</td><td class="va-num mono">100.0%</td></tr><tr><td class="va-tier"><span style="color:#e8710a;font-weight:bold;">回购</span></td><td><span class="va-pill up">扩散中</span></td><td class="va-num mono">4</td><td class="va-num"><span class="va-bar va-bar-up"><i style="width:57%"></i></span></td><td class="va-num">0</td><td class="va-num mono">11.1%</td></tr><tr><td class="va-tier"><span style="color:#e8710a;font-weight:bold;">华为昇腾</span></td><td><span class="va-pill up">维持</span></td><td class="va-num mono">3</td><td class="va-num"><span class="va-bar va-bar-up"><i style="width:43%"></i></span></td><td class="va-num">2</td><td class="va-num mono">11.8%</td></tr><tr><td class="va-tier"><span style="color:#e8710a;font-weight:bold;">半导体设备</span></td><td><span class="va-pill up">维持</span></td><td class="va-num mono">3</td><td class="va-num"><span class="va-bar va-bar-up"><i style="width:43%"></i></span></td><td class="va-num">0</td><td class="va-num mono">18.2%</td></tr><tr><td class="va-tier"><span style="color:#e8710a;font-weight:bold;">算力</span></td><td><span class="va-pill down">高标独活</span></td><td class="va-num mono">2</td><td class="va-num"><span class="va-bar va-bar-up"><i style="width:29%"></i></span></td><td class="va-num">0</td><td class="va-num mono">28.6%</td></tr><tr><td class="va-tier"><span style="color:#e8710a;font-weight:bold;">回购完成</span></td><td><span class="va-pill down">高标独活</span></td><td class="va-num mono">2</td><td class="va-num"><span class="va-bar va-bar-up"><i style="width:29%"></i></span></td><td class="va-num">0</td><td class="va-num mono">33.3%</td></tr><tr><td class="va-tier"><span style="color:#e8710a;font-weight:bold;">光模块</span></td><td><span class="va-pill down">高标独活</span></td><td class="va-num mono">2</td><td class="va-num"><span class="va-bar va-bar-up"><i style="width:29%"></i></span></td><td class="va-num">0</td><td class="va-num mono">40.0%</td></tr><tr><td class="va-tier"><span style="color:#e8710a;font-weight:bold;">关节减速器</span></td><td><span class="va-pill down">昨日题材未再涨停</span></td><td class="va-num mono">0</td><td class="va-num"><span class="va-bar va-bar-up"><i style="width:0%"></i></span></td><td class="va-num">0</td><td class="va-num mono">0.0%</td></tr><tr><td class="va-tier"><span style="color:#e8710a;font-weight:bold;">商业航天</span></td><td><span class="va-pill down">昨日题材未再涨停</span></td><td class="va-num mono">0</td><td class="va-num"><span class="va-bar va-bar-up"><i style="width:0%"></i></span></td><td class="va-num">0</td><td class="va-num mono">0.0%</td></tr></tbody></table></div><p class="va-table-note">状态由昨日同题材成员今日是否继续涨停判定；来源站编辑归因，非公司确认。</p></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>最近几天怎么走的</h2><span>六个指标逐日取值，最后一天是复盘日</span></div><div class="va-panel post-content"><div class="va-hb-grid"><div class="va-hb-card"><p class="va-hb-h"><b>涨停家数</b><span>单位 家</span></p><div class="va-hb"><span class="va-hb-row"><em>12-01</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:15.6%"></i></i><b class="va-hb-n">65</b></span><span class="va-hb-row"><em>11-30</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:54.2%"></i></i><b class="va-hb-n">226</b></span><span class="va-hb-row"><em>11-27</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:100.0%"></i></i><b class="va-hb-n">417</b></span><span class="va-hb-row"><em>11-26</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:15.6%"></i></i><b class="va-hb-n">65</b></span><span class="va-hb-row"><em>11-25</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:12.2%"></i></i><b class="va-hb-n">51</b></span><span class="va-hb-row"><em>11-24</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:13.2%"></i></i><b class="va-hb-n">55</b></span><span class="va-hb-row"><em>11-23</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:35.0%"></i></i><b class="va-hb-n">146</b></span><span class="va-hb-row"><em>11-20</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:6.7%"></i></i><b class="va-hb-n">28</b></span><span class="va-hb-row"><em>11-19</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:5.5%"></i></i><b class="va-hb-n">23</b></span><span class="va-hb-row last"><em>11-18</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:9.8%"></i></i><b class="va-hb-n">41</b></span></div></div><div class="va-hb-card"><p class="va-hb-h"><b>最高连板</b><span>单位 板</span></p><div class="va-hb"><span class="va-hb-row"><em>12-01</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:83.3%"></i></i><b class="va-hb-n">5</b></span><span class="va-hb-row"><em>11-30</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:83.3%"></i></i><b class="va-hb-n">5</b></span><span class="va-hb-row"><em>11-27</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:100.0%"></i></i><b class="va-hb-n">6</b></span><span class="va-hb-row"><em>11-26</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:83.3%"></i></i><b class="va-hb-n">5</b></span><span class="va-hb-row"><em>11-25</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:83.3%"></i></i><b class="va-hb-n">5</b></span><span class="va-hb-row"><em>11-24</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:66.7%"></i></i><b class="va-hb-n">4</b></span><span class="va-hb-row"><em>11-23</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:83.3%"></i></i><b class="va-hb-n">5</b></span><span class="va-hb-row"><em>11-20</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:66.7%"></i></i><b class="va-hb-n">4</b></span><span class="va-hb-row"><em>11-19</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:50.0%"></i></i><b class="va-hb-n">3</b></span><span class="va-hb-row last"><em>11-18</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:66.7%"></i></i><b class="va-hb-n">4</b></span></div></div><div class="va-hb-card"><p class="va-hb-h"><b>炸板率（越低越热）</b><span>比例</span></p><div class="va-hb"><span class="va-hb-row"><em>12-01</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:66.7%"></i></i><b class="va-hb-n">36.9%</b></span><span class="va-hb-row"><em>11-30</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:23.7%"></i></i><b class="va-hb-n">13.1%</b></span><span class="va-hb-row"><em>11-27</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:16.6%"></i></i><b class="va-hb-n">9.2%</b></span><span class="va-hb-row"><em>11-26</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:55.8%"></i></i><b class="va-hb-n">30.9%</b></span><span class="va-hb-row"><em>11-25</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:67.0%"></i></i><b class="va-hb-n">37.0%</b></span><span class="va-hb-row"><em>11-24</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:100.0%"></i></i><b class="va-hb-n">55.3%</b></span><span class="va-hb-row"><em>11-23</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:25.5%"></i></i><b class="va-hb-n">14.1%</b></span><span class="va-hb-row"><em>11-20</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:36.2%"></i></i><b class="va-hb-n">20.0%</b></span><span class="va-hb-row"><em>11-19</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:92.4%"></i></i><b class="va-hb-n">51.1%</b></span><span class="va-hb-row last"><em>11-18</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:66.8%"></i></i><b class="va-hb-n">36.9%</b></span></div></div><div class="va-hb-card"><p class="va-hb-h"><b>赚钱效应中位数</b><span>单位 %</span></p><div class="va-hb"><span class="va-hb-row"><em>12-01</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:1.7%"></i></i><b class="va-hb-n">-0.17</b></span><span class="va-hb-row"><em>11-30</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:91.2%"></i></i><b class="va-hb-n">+9.11</b></span><span class="va-hb-row"><em>11-27</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:62.8%"></i></i><b class="va-hb-n">+6.27</b></span><span class="va-hb-row"><em>11-26</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:50.8%"></i></i><b class="va-hb-n">+5.07</b></span><span class="va-hb-row"><em>11-25</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:44.7%"></i></i><b class="va-hb-n">-4.47</b></span><span class="va-hb-row"><em>11-24</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:32.6%"></i></i><b class="va-hb-n">+3.26</b></span><span class="va-hb-row"><em>11-23</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:100.0%"></i></i><b class="va-hb-n">+9.99</b></span><span class="va-hb-row"><em>11-20</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:50.9%"></i></i><b class="va-hb-n">-5.08</b></span><span class="va-hb-row"><em>11-19</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:7.5%"></i></i><b class="va-hb-n">-0.75</b></span><span class="va-hb-row last"><em>11-18</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:7.3%"></i></i><b class="va-hb-n">+0.73</b></span></div></div><div class="va-hb-card"><p class="va-hb-h"><b>跌超5%家数</b><span>单位 家</span></p><div class="va-hb"><span class="va-hb-row"><em>12-01</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:100.0%"></i></i><b class="va-hb-n">24</b></span><span class="va-hb-row"><em>11-30</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:0.0%"></i></i><b class="va-hb-n">0</b></span><span class="va-hb-row"><em>11-27</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:8.3%"></i></i><b class="va-hb-n">2</b></span><span class="va-hb-row"><em>11-26</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:37.5%"></i></i><b class="va-hb-n">9</b></span><span class="va-hb-row"><em>11-25</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:100.0%"></i></i><b class="va-hb-n">24</b></span><span class="va-hb-row"><em>11-24</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:12.5%"></i></i><b class="va-hb-n">3</b></span><span class="va-hb-row"><em>11-23</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:0.0%"></i></i><b class="va-hb-n">0</b></span><span class="va-hb-row"><em>11-20</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:50.0%"></i></i><b class="va-hb-n">12</b></span><span class="va-hb-row"><em>11-19</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:54.2%"></i></i><b class="va-hb-n">13</b></span><span class="va-hb-row last"><em>11-18</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:41.7%"></i></i><b class="va-hb-n">10</b></span></div></div><div class="va-hb-card"><p class="va-hb-h"><b>1进2 晋级率</b><span>比例</span></p><div class="va-hb"><span class="va-hb-row"><em>12-01</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:14.4%"></i></i><b class="va-hb-n">7.5%</b></span><span class="va-hb-row"><em>11-30</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:67.5%"></i></i><b class="va-hb-n">35.1%</b></span><span class="va-hb-row"><em>11-27</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:82.9%"></i></i><b class="va-hb-n">43.1%</b></span><span class="va-hb-row"><em>11-26</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:46.7%"></i></i><b class="va-hb-n">24.3%</b></span><span class="va-hb-row"><em>11-25</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:38.5%"></i></i><b class="va-hb-n">20.0%</b></span><span class="va-hb-row"><em>11-24</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:36.9%"></i></i><b class="va-hb-n">19.2%</b></span><span class="va-hb-row"><em>11-23</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:100.0%"></i></i><b class="va-hb-n">52.0%</b></span><span class="va-hb-row"><em>11-20</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:10.8%"></i></i><b class="va-hb-n">5.6%</b></span><span class="va-hb-row"><em>11-19</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:11.7%"></i></i><b class="va-hb-n">6.1%</b></span><span class="va-hb-row last"><em>11-18</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:43.5%"></i></i><b class="va-hb-n">22.6%</b></span></div></div></div><p class="va-mini">最近 10 个交易日，最上面一行是复盘日；每张图的柱长只在同一指标内缩放，看的是这项指标自己这几天处在高位还是低位。</p></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>当日事件串</h2><span>最高标、反复开板、断板、高标跌停等已发生的事实</span></div><div class="va-panel post-content"><div class="va-table-wrap"><table class="va-table"><thead><tr><th>个股</th><th>事件</th><th>行业</th><th>说明</th><th>当日涨跌</th></tr></thead><tbody><tr><td class="va-tier"><span style="color:#1a73e8;font-weight:bold;">证通电子</span> <span class="va-mono dim">002197</span></td><td><span class="va-pill up">最高标</span></td><td class="va-num">计算机设</td><td class="va-num mono">今日最高 5 板</td><td class="va-num mono up">+9.95%</td></tr><tr><td class="va-tier"><span style="color:#1a73e8;font-weight:bold;">北特科技</span> <span class="va-mono dim">603009</span></td><td><span class="va-pill up">反复开板</span></td><td class="va-num"><span style="color:#7b3fe4;font-weight:bold;">汽车零部</span></td><td class="va-num mono">炸板 52 次后回封</td><td class="va-num mono up">+10.00%</td></tr><tr><td class="va-tier"><span style="color:#1a73e8;font-weight:bold;">金沃股份</span> <span class="va-mono dim">300984</span></td><td><span class="va-pill up">反复开板</span></td><td class="va-num"><span style="color:#7b3fe4;font-weight:bold;">通用设备</span></td><td class="va-num mono">炸板 20 次后回封</td><td class="va-num mono up">+19.99%</td></tr><tr><td class="va-tier"><span style="color:#1a73e8;font-weight:bold;">金海通</span> <span class="va-mono dim">603061</span></td><td><span class="va-pill up">反复开板</span></td><td class="va-num">半导体</td><td class="va-num mono">炸板 10 次后回封</td><td class="va-num mono up">+10.00%</td></tr><tr><td class="va-tier"><span style="color:#1a73e8;font-weight:bold;">常山北明</span> <span class="va-mono dim">000158</span></td><td><span class="va-pill up">题材首封</span></td><td class="va-num">IT服务Ⅱ</td><td class="va-num mono">IT服务Ⅱ 当日最早封板</td><td class="va-num mono up">+10.00%</td></tr><tr><td class="va-tier"><span style="color:#1a73e8;font-weight:bold;">通化金马</span> <span class="va-mono dim">000766</span></td><td><span class="va-pill up">题材首封</span></td><td class="va-num"><span style="color:#7b3fe4;font-weight:bold;">化学制药</span></td><td class="va-num mono"><span style="color:#7b3fe4;font-weight:bold;">化学制药</span> 当日最早封板</td><td class="va-num mono up">+10.03%</td></tr><tr><td class="va-tier"><span style="color:#1a73e8;font-weight:bold;">证通电子</span> <span class="va-mono dim">002197</span></td><td><span class="va-pill up">题材首封</span></td><td class="va-num">计算机设</td><td class="va-num mono">计算机设 当日最早封板</td><td class="va-num mono up">+9.95%</td></tr><tr><td class="va-tier"><span style="color:#1a73e8;font-weight:bold;">拓维信息</span> <span class="va-mono dim">002261</span></td><td><span class="va-pill up">题材首封</span></td><td class="va-num"><span style="color:#7b3fe4;font-weight:bold;">软件开发</span></td><td class="va-num mono"><span style="color:#7b3fe4;font-weight:bold;">软件开发</span> 当日最早封板</td><td class="va-num mono up">+10.01%</td></tr><tr><td class="va-tier"><span style="color:#1a73e8;font-weight:bold;">中嘉博创</span> <span class="va-mono dim">000889</span></td><td><span class="va-pill up">高位断板</span></td><td class="va-num">通信服务</td><td class="va-num mono">昨日 3 板，今日炸板未回封（炸 6 次）</td><td class="va-num mono up">+3.38%</td></tr><tr><td class="va-tier"><span style="color:#1a73e8;font-weight:bold;">意华股份</span> <span class="va-mono dim">002897</span></td><td><span class="va-pill down">连板断板</span></td><td class="va-num"><span style="color:#7b3fe4;font-weight:bold;">通信设备</span></td><td class="va-num mono">昨日 2 板，今日炸板未回封</td><td class="va-num mono up">+4.77%</td></tr><tr><td class="va-tier"><span style="color:#1a73e8;font-weight:bold;">莲花控股</span> <span class="va-mono dim">600186</span></td><td><span class="va-pill down">连板断板</span></td><td class="va-num">调味发酵</td><td class="va-num mono">昨日 2 板，今日炸板未回封</td><td class="va-num mono up">+6.24%</td></tr><tr><td class="va-tier"><span style="color:#1a73e8;font-weight:bold;">灵动股份</span> <span class="va-mono dim">603955</span></td><td><span class="va-pill down">连板断板</span></td><td class="va-num">基础建设</td><td class="va-num mono">昨日 2 板，今日炸板未回封</td><td class="va-num mono up">+8.29%</td></tr></tbody></table></div><p class="va-table-note">共 19 条；只记录当日已发生的事实，不含预测。</p></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>汇总研判</h2><span>程序核对过的数字 + 模型写的解释，缺口如实标注</span></div><div class="va-panel post-content"><h3>盘面研判</h3><p>情绪档位：退潮</p><p>涨停池较上个交易日收缩，涨停样本收益中位转弱、低位晋级偏冷、炸板与深跌转差；宽度样本跌多涨少，盘口按退潮定性。</p><h3><span style="color:#e8710a;font-weight:bold;">稀土永磁</span></h3><p>涨停题材串热度靠前，样本集中在低位封板，已覆盖样本此前未见；可称当日新增分支。</p><p>风险：仅当日封板证据，未见连板梯队；封板时点偏后，不能外推为市场新主线。</p><h3><span style="color:#e8710a;font-weight:bold;">人形机器人</span>与<span style="color:#e8710a;font-weight:bold;">机器人</span>关联方向</h3><p>热度靠前并保留连板延续，样本中有不同板位，属于涨停样本内的活跃方向，不等于全市场主线。</p><p>风险：延续样本偏少且有开板分歧，扩散标签仅描述当日覆盖样本，缺少连续确认时可视为当日分支。</p><h3><span style="color:#e8710a;font-weight:bold;">华为昇腾</span></h3><p>题材归档为维持，涨停样本集中为连板，最高标处在该题材顶层，说明高位仍有延续样本。</p><p>风险：该题材仍有开板，延续样本有限；板位结构跨题材，不能证明题材内部厚度，也不揭示资金主体。</p><h3>风险提示</h3><p>涨停池收缩，涨停样本收益中位、低位晋级、炸板与深跌同步转差，退潮判断主要来自这些样本。</p><p>宽度样本跌多涨少，全市场跌停样本存在；封板质量有未开板和反复回封，分歧不能忽略。</p><p>题材归因非公司确认且不含北交所，大赛道资金数据本分项未提供；龙虎榜和归档均属样本，不能外推主线或逐日演化。</p><h3>明日验证条件</h3><p>涨停家数 预期下降：若涨停家数低于有效基准并继续下行，支持收缩延续；若回到基准附近或上方，则构成反证。</p><p>1进2 晋级率 预期下降：若低位晋级率低于基准并继续下行，支持接力偏冷；若修复到基准附近或上方，则反证。</p><p>赚钱效应中位数 预期下降：若涨停样本表现中位数低于基准并继续下行，支持退潮；若回升则反证。</p><p>炸板率 预期上升：若炸板比例高于基准并继续上行，支持分歧扩大；若回落则反证。</p></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>情绪面</h2></div><div class="va-panel post-content"><p>对比日赚钱效应未延续，涨停样本均值微正而中位转负，少量大涨抬高均值，多数体感偏弱。</p><p>涨停数量、首板晋级、炸板率和深跌同步转差，按派生读数归为退潮；高位梯队仍在，但不足以抵消接力与亏钱效应恶化。</p><p>连板溢价只描述对比日高位样本，样本量见所引指标，不能代表全市场或推断资金主体。</p><p>全市场板位连续只说明跨题材厚度；中间梯队缺档不能推断高位断板后的承接缺位。</p><p>短期窗口低点后的间隔与当日回落不同，启发式起点不等于真实起点。</p><p>封板质量分化，全天未开板与早盘封板构成支撑，反复开板和尾盘回封显示分歧，炸板率不等于失败后的跌幅痛感。</p><p><span style="color:#e8710a;font-weight:bold;">稀土永磁</span>数量最多且首封偏后，<span style="color:#e8710a;font-weight:bold;">人形机器人</span>保有连板延续，高标仍在<span style="color:#e8710a;font-weight:bold;">华为昇腾</span>等既有强势方向；首封时点只描述节奏，不能单凭早晚定性发酵。</p><p>常规、高波动、北交所与特别处理样本生态不同，晋级表现不宜混读。</p><p>历史分位需放回样本窗口看，深跌样本与首板晋级处偏冷端，最高梯队处偏热端，不能推出后续方向。</p><p>对比日炸板股修复情况本分项未提供，同题材接力证据待核实。</p></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>资金面</h2></div><div class="va-panel post-content"><p>行业主力净额榜中，煤炭开采、白酒等净流入居前，元器件、半导体等净流出居前；石油加工获净流入但收跌，净额与涨跌不同向。</p><p>成交额榜样本中，中际旭创、新易盛收跌，东山精密收红；排名只说明相对活跃，缺前期成交量对照，不作量能定性。</p><p>市场宽度样本上涨家数少于下跌家数，昨日涨停样本反馈偏冷。</p><p>同口径短周期累计中，元器件、半导体等为净流出，显示流出延续；它非主力口径，不能与东财主力净额相加或认定资金主体相同。</p><p>序列截至目标日，末日一致；时间戳目标日与实际返回一致，端点未核实，结论强度降低。</p><p>沪深港通各字段原值均为正，非独立快照且缺连续序列，只确认字段方向。</p><p>融资融券本分项未提供分交易所融资余额与融资买入，不能判断杠杆存量或跨交易所加总，不等同主力净流入或涨跌。</p><p>大赛道本分项未提供当日概念与行业资金流，仅说明缺口，不代表无该现象。</p></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>题材热点</h2></div><div class="va-panel post-content"><p>样本为沪深主板、创业板、科创板涨停股，不含北交所；题材串覆盖涨停样本较满，归因来自源站编辑，非公司确认。</p><p><span style="color:#e8710a;font-weight:bold;">稀土永磁</span>热度最高，<span style="color:#e8710a;font-weight:bold;">人形机器人</span>、<span style="color:#e8710a;font-weight:bold;">合成生物</span>、<span style="color:#e8710a;font-weight:bold;">机器人</span>较活跃，国企改革、<span style="color:#e8710a;font-weight:bold;">回购</span>、<span style="color:#e8710a;font-weight:bold;">半导体设备</span>、<span style="color:#e8710a;font-weight:bold;">华为昇腾</span>有事件密度；这只说明归因集中度，不等于全市场主线。</p><p>跨日对照中，<span style="color:#e8710a;font-weight:bold;">人形机器人</span>、<span style="color:#e8710a;font-weight:bold;">机器人</span>、<span style="color:#e8710a;font-weight:bold;">合成生物</span>、<span style="color:#e8710a;font-weight:bold;">回购</span>被标为扩散，但延续、封板时段和炸板差异明显；<span style="color:#e8710a;font-weight:bold;">华为昇腾</span>等标为维持，高位梯队与开板并存。</p><p><span style="color:#e8710a;font-weight:bold;">稀土永磁</span>在已覆盖样本昨日记录中未见，当日午后集中封板且无连板，只能称当日新增分支，不能外推为市场新题材。</p><p>反证在于全市场宽度偏弱，跌多涨少；昨日样本回撤显示晋级偏冷、跌超偏多，封板质量并不一致。</p><p>外部线索只作事实线索，未见与前列题材直接对应的可核验催化，少量线索时间不适配目标日，全网检索本分项未提供，不能判定因果。</p><p>后续若同题材跨日重复封板且梯队延续，可支持延续；若仅当日集中封板，则构成持续性反证。</p></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>龙虎榜游资</h2></div><div class="va-panel post-content"><p>本分项来自龙虎榜净买额榜及席位线索，不是全市场。</p><p>行业字段不是题材归属；元器件、<span style="color:#7b3fe4;font-weight:bold;">通信设备</span>、软件服务、汽车配件在样本中相对集中，只能说明行业分布相对集中，不能称炒作主线。</p><p>连续偏离触发只是披露情形，不揭示资金意图。</p><p>名单内机构专用席位净买方向存在差别，部分标的机构参与度较高，也有标的机构净卖；这不证明筹码稳定或后续涨跌。</p><p>席位线索含北向、机构专用、知名游资席位、普通营业部，均为名称归类，不是确证身份。</p><p>东财解读标签含机构买入、上海资金买入、主买席位、普通席位买入、机构卖出等；这是东财口径与历史成功率，不代表本次必然成功，也不构成买卖依据。</p><p>不同统计窗口未合并计算，重复上榜只作并列归档。</p><p>本分项未提供全市场成交、跨日席位追踪和确证身份材料，不能判断主线延续或资金接力；后续同类行业继续重复上榜且席位线索重复出现才支持持续性判断，若不再重复则仅保留当日样本结论。</p></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>龙头跟踪</h2></div><div class="va-panel post-content"><p>展示样本的最高标为<span style="color:#1a73e8;font-weight:bold;">证通电子</span>，行业归为计算机设，处在当日梯队顶层；材料仅展示梯队前列，不能等同全貌。</p><p>相对已有归档，高度低于克来机电曾处高位，与中京电子、全筑股份的归档高层相当，身份和行业已更换。</p><p>归档日期不连续，不能称逐日演化。</p><p>盘面变化主要是样本收缩与承接转弱：涨停池规模较上个交易日收缩，派生情绪连续转弱，低位向连板晋级偏冷，上个交易日涨停样本中位表现转弱且深跌样本增加，炸板比例偏高。</p><p>相关读数是样本或派生口径，不是全市场结论。</p><p>缺口在于，同标的连续记录不齐，不能判定归档标的晋级或断板；展示样本未见不能推导退潮。</p><p>本分项未提供龙虎榜席位材料，不能判断席位结构或真实资金主体。</p><p>行业与题材标签只有当日归因和归类口径，缺少跨日证据只能称当日分支；后续需以连续归档补齐为前提，持续处于高层支持身份延续，明确断板记录支持身份切换。</p></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>板块与宏观</h2></div><div class="va-panel post-content"><p>大赛道跟踪：当日概念与行业资金流均未取到（东财 clist 被掐且无替代），本分项无板块资金数据可用；资料缺失只说明缺口，不代表市场无该现象。</p><p>（口径提示：取数前后参考行情均对应 2026-12-01 收盘；资金流/板块来自当前接口，并非独立历史快照，端点本身的时间戳未单独核实。</p><p>）</p></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>主要指数 · 中长期位置</h2><span>5/20/60/250 日涨跌、年初至今、离一年高点与均线位置</span></div><div class="va-panel post-content"><div class="va-table-wrap"><table class="va-table"><thead><tr><th>指数</th><th>收盘</th><th>当日</th><th>5 日</th><th>20 日</th><th>60 日</th><th>250 日</th><th>年初至今</th><th>离一年高点</th><th>均线</th></tr></thead><tbody><tr><td><span class="va-tier">上证指数</span></td><td>3,653.22</td><td><span class="down">-0.58%</span></td><td><span class="up">+2.95%</span></td><td><span class="up">+1.25%</span></td><td><span class="down">-8.36%</span></td><td><span class="down">-7.44%</span></td><td><span class="down">-7.95%</span></td><td><span class="down">-13.89%</span></td><td><span class="up" title="20 日均线 3,609.09">20上</span> <span class="down" title="60 日均线 3,745.68">60下</span> <span class="down" title="250 日均线 3,948.85">250下</span></td></tr><tr><td><span class="va-tier">深证成指</span></td><td>11,001.46</td><td><span class="down">-1.37%</span></td><td><span class="up">+5.54%</span></td><td><span class="up">+1.14%</span></td><td><span class="down">-21.50%</span></td><td><span class="down">-15.89%</span></td><td><span class="down">-18.66%</span></td><td><span class="down">-32.81%</span></td><td><span class="up" title="20 日均线 10,838.60">20上</span> <span class="down" title="60 日均线 12,035.33">60下</span> <span class="down" title="250 日均线 13,809.66">250下</span></td></tr><tr><td><span class="va-tier">创业板指</span></td><td>2,469.09</td><td><span class="down">-2.88%</span></td><td><span class="up">+8.34%</span></td><td><span class="up">+3.24%</span></td><td><span class="down">-28.20%</span></td><td><span class="down">-19.75%</span></td><td><span class="down">-22.92%</span></td><td><span class="down">-43.52%</span></td><td><span class="up" title="20 日均线 2,392.72">20上</span> <span class="down" title="60 日均线 2,813.39">60下</span> <span class="down" title="250 日均线 3,348.19">250下</span></td></tr><tr><td><span class="va-tier">沪深300</span></td><td>4,082.27</td><td><span class="down">-0.78%</span></td><td><span class="up">+2.99%</span></td><td><span class="up">+1.83%</span></td><td><span class="down">-11.74%</span></td><td><span class="down">-11.03%</span></td><td><span class="down">-11.83%</span></td><td><span class="down">-19.32%</span></td><td><span class="up" title="20 日均线 4,019.01">20上</span> <span class="down" title="60 日均线 4,224.72">60下</span> <span class="down" title="250 日均线 4,587.80">250下</span></td></tr></tbody></table></div><p class="va-table-note">N 日涨跌 = 最新收盘 ÷ N 个交易日前收盘 − 1；离一年高点 = 最新收盘 ÷ 250 日最高收盘 − 1；均线一列是收盘在 20/60/250 日均线的上方还是下方。数据来自 Tushare 指数日线，截至复盘日。</p></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>主要指数与隔夜外围</h2><span>当日快照 + 外围各自交易日；历史区间这一路没取</span></div><div class="va-panel post-content"><p class="va-gap">主要指数：本机指数接口没取到。</p></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>两融余额</h2><span>Tushare 日度汇总：当日读数 + 近 20 个交易日走势</span></div><div class="va-panel post-content"><div class="va-grid va-grid-wide"><div class="va-stat"><p class="va-stat-k">两融余额</p><p class="va-stat-v flat">22,015 亿</p><p class="va-stat-s">融资融券余额合计 · 2026-12-01</p></div></div><div class="va-hb-grid va-hb-grid-1" style="margin-top:12px"><div class="va-hb-card"><p class="va-hb-h"><b>近 20 个交易日两融余额</b><span>单位 亿元</span></p><div class="va-hb"><span class="va-hb-row last"><em>11-30</em><i class="va-hb-track"><i class="va-hb-fill va-hb-flat" style="width:38.7%"></i></i><b class="va-hb-n">22,015</b></span><span class="va-hb-row"><em>11-27</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:5.3%"></i></i><b class="va-hb-n">21,437</b></span><span class="va-hb-row"><em>11-26</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:4.0%"></i></i><b class="va-hb-n">21,346</b></span><span class="va-hb-row"><em>11-25</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:9.1%"></i></i><b class="va-hb-n">21,504</b></span><span class="va-hb-row"><em>11-24</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:21.5%"></i></i><b class="va-hb-n">21,718</b></span><span class="va-hb-row"><em>11-23</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:21.1%"></i></i><b class="va-hb-n">21,711</b></span><span class="va-hb-row"><em>11-20</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:26.2%"></i></i><b class="va-hb-n">21,798</b></span><span class="va-hb-row"><em>11-19</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:50.8%"></i></i><b class="va-hb-n">22,223</b></span><span class="va-hb-row"><em>11-18</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:59.8%"></i></i><b class="va-hb-n">22,378</b></span><span class="va-hb-row"><em>11-17</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:64.8%"></i></i><b class="va-hb-n">22,466</b></span><span class="va-hb-row"><em>11-16</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:75.5%"></i></i><b class="va-hb-n">22,650</b></span><span class="va-hb-row"><em>11-13</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:88.0%"></i></i><b class="va-hb-n">22,865</b></span><span class="va-hb-row"><em>11-12</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:97.4%"></i></i><b class="va-hb-n">23,029</b></span><span class="va-hb-row"><em>11-11</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:97.1%"></i></i><b class="va-hb-n">23,023</b></span><span class="va-hb-row"><em>11-10</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:92.6%"></i></i><b class="va-hb-n">22,946</b></span><span class="va-hb-row"><em>11-09</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:93.3%"></i></i><b class="va-hb-n">22,958</b></span><span class="va-hb-row"><em>11-06</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:86.1%"></i></i><b class="va-hb-n">22,834</b></span><span class="va-hb-row"><em>11-05</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:100.0%"></i></i><b class="va-hb-n">23,073</b></span><span class="va-hb-row"><em>11-04</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:96.0%"></i></i><b class="va-hb-n">23,004</b></span><span class="va-hb-row"><em>11-03</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:95.1%"></i></i><b class="va-hb-n">22,989</b></span></div></div></div><p class="va-mini">余额按沪深京合计，最上面一行是复盘日；柱长按这 20 天的区间（21,346 ~ 23,073 亿）铺满，柱子颜色是较上一交易日的升降。来源 Tushare 融资融券汇总。</p><div class="va-hb-grid va-hb-grid-1" style="margin-top:12px"><div class="va-hb-card"><p class="va-hb-h"><b>近 20 个交易日融资净买入</b><span>20 日合计 -1,298 亿</span></p><div class="va-hb"><span class="va-hb-row last"><em>11-30</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:100.0%"></i></i><b class="va-hb-n">+574</b></span><span class="va-hb-row"><em>11-27</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:15.2%"></i></i><b class="va-hb-n">+87</b></span><span class="va-hb-row"><em>11-26</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:27.4%"></i></i><b class="va-hb-n">-157</b></span><span class="va-hb-row"><em>11-25</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:36.1%"></i></i><b class="va-hb-n">-207</b></span><span class="va-hb-row"><em>11-24</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:1.5%"></i></i><b class="va-hb-n">+3</b></span><span class="va-hb-row"><em>11-23</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:15.3%"></i></i><b class="va-hb-n">-88</b></span><span class="va-hb-row"><em>11-20</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:72.7%"></i></i><b class="va-hb-n">-417</b></span><span class="va-hb-row"><em>11-19</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:26.9%"></i></i><b class="va-hb-n">-154</b></span><span class="va-hb-row"><em>11-18</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:15.3%"></i></i><b class="va-hb-n">-88</b></span><span class="va-hb-row"><em>11-17</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:32.4%"></i></i><b class="va-hb-n">-186</b></span><span class="va-hb-row"><em>11-16</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:37.3%"></i></i><b class="va-hb-n">-214</b></span><span class="va-hb-row"><em>11-13</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:28.9%"></i></i><b class="va-hb-n">-166</b></span><span class="va-hb-row"><em>11-12</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:1.5%"></i></i><b class="va-hb-n">+7</b></span><span class="va-hb-row"><em>11-11</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:13.1%"></i></i><b class="va-hb-n">+75</b></span><span class="va-hb-row"><em>11-10</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:2.4%"></i></i><b class="va-hb-n">-14</b></span><span class="va-hb-row"><em>11-09</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:21.1%"></i></i><b class="va-hb-n">+121</b></span><span class="va-hb-row"><em>11-06</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:41.0%"></i></i><b class="va-hb-n">-235</b></span><span class="va-hb-row"><em>11-05</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:11.8%"></i></i><b class="va-hb-n">+68</b></span><span class="va-hb-row"><em>11-04</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:2.4%"></i></i><b class="va-hb-n">+14</b></span><span class="va-hb-row"><em>11-03</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:55.8%"></i></i><b class="va-hb-n">-320</b></span></div></div></div><p class="va-mini">融资净买入 = 当日融资买入额 − 融资偿还额，按沪深京合计，单位亿元；这 20 天里有 8 天净买入为正。柱长按最大绝对值（574 亿）缩放，红为净买入、绿为净卖出。来源 Tushare 融资融券汇总。</p></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>两融杠杆观察</h2><span>近20交易日融资净买入柱与融资余额线叠加；仅作方向描述与验证条件</span></div><div class="va-panel post-content"><img src="/cards/margin-2026-12-01.png" alt="近20交易日两融余额与融资净买入叠加图" style="width:100%;max-width:941px;height:auto;display:block;margin:4px auto 10px;border:1px solid var(--va-border,#e4e6ea);border-radius:8px" loading="lazy"><p>上图：红柱=融资净买入（加杠杆），绿柱=融资净偿还（去杠杆）；蓝线=融资余额（右轴）。</p><p>两者叠加观察杠杆资金的方向与持续性。</p><p>近 20 个交易日，融资余额自 22705 亿回落至 21715 亿（累计 -990 亿）；</p><p>融资净买入为正 8 天、为负 12 天，最近 5 日中 3 天为净买入，最新一日 +574 亿。</p><p>余额回落叠加多数日净偿还，指向杠杆资金持续收缩；后续若净买入转正且余额止跌，才构成收缩缓和的反证。</p><p>以上仅为公开数据的方向描述与后续验证条件，不构成操作指引；余额为融资余额口径，不等同于全市场两融余额。</p></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>资金去了哪</h2><span>申万二级行业主力净流入前 10 / 净流出前 5，按成分股资金流汇总</span></div><div class="va-panel post-content"><div class="va-hb-grid"><div class="va-hb-card"><p class="va-hb-h"><b>净流入前 10</b><span>单位 亿元</span></p><div class="va-hb"><span class="va-hb-row"><em class="va-hb-name">小家电</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:7.6%"></i></i><b class="va-hb-n">+8.22</b><span class="va-hb-sub">涨 -3.50%</span></span><span class="va-hb-row"><em class="va-hb-name">煤炭开采</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:5.7%"></i></i><b class="va-hb-n">+6.10</b><span class="va-hb-sub">涨 +0.72%</span></span><span class="va-hb-row"><em class="va-hb-name">国有大型银行Ⅱ</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:5.4%"></i></i><b class="va-hb-n">+5.81</b><span class="va-hb-sub">涨 -0.04%</span></span><span class="va-hb-row"><em class="va-hb-name">白酒Ⅱ</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:3.6%"></i></i><b class="va-hb-n">+3.84</b><span class="va-hb-sub">涨 +1.24%</span></span><span class="va-hb-row"><em class="va-hb-name">航运港口</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:3.0%"></i></i><b class="va-hb-n">+3.20</b><span class="va-hb-sub">涨 +0.37%</span></span><span class="va-hb-row"><em class="va-hb-name">普钢</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:2.5%"></i></i><b class="va-hb-n">+2.74</b><span class="va-hb-sub">涨 -0.18%</span></span><span class="va-hb-row"><em class="va-hb-name">房屋建设Ⅱ</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:2.2%"></i></i><b class="va-hb-n">+2.41</b><span class="va-hb-sub">涨 +0.19%</span></span><span class="va-hb-row"><em class="va-hb-name">炼化及贸易</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:1.0%"></i></i><b class="va-hb-n">+1.08</b><span class="va-hb-sub">涨 -0.45%</span></span><span class="va-hb-row"><em class="va-hb-name">焦炭Ⅱ</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:0.8%"></i></i><b class="va-hb-n">+0.86</b><span class="va-hb-sub">涨 +1.33%</span></span><span class="va-hb-row"><em class="va-hb-name">物流</em><i class="va-hb-track"><i class="va-hb-fill va-hb-up" style="width:0.7%"></i></i><b class="va-hb-n">+0.77</b><span class="va-hb-sub">涨 -0.00%</span></span></div></div><div class="va-hb-card"><p class="va-hb-h"><b>净流出前 5</b><span>单位 亿元</span></p><div class="va-hb"><span class="va-hb-row"><em class="va-hb-name">半导体</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:100.0%"></i></i><b class="va-hb-n">-107.60</b><span class="va-hb-sub">涨 -2.25%</span></span><span class="va-hb-row"><em class="va-hb-name"><span style="color:#7b3fe4;font-weight:bold;">通信设备</span></em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:72.5%"></i></i><b class="va-hb-n">-78.06</b><span class="va-hb-sub">涨 -1.40%</span></span><span class="va-hb-row"><em class="va-hb-name">元件</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:48.9%"></i></i><b class="va-hb-n">-52.63</b><span class="va-hb-sub">涨 -0.77%</span></span><span class="va-hb-row"><em class="va-hb-name"><span style="color:#7b3fe4;font-weight:bold;">软件开发</span></em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:41.7%"></i></i><b class="va-hb-n">-44.84</b><span class="va-hb-sub">涨 -1.44%</span></span><span class="va-hb-row"><em class="va-hb-name">光学光电子</em><i class="va-hb-track"><i class="va-hb-fill va-hb-down" style="width:36.0%"></i></i><b class="va-hb-n">-38.70</b><span class="va-hb-sub">涨 -1.99%</span></span></div></div></div><p class="va-mini">申万 2021 二级行业，共 124 个行业有资金流；净额 = 成分股当日主力净额合计（Tushare moneyflow），涨跌幅为成分股等权均值，不是行业指数涨跌。柱长按两类合起来的最大绝对值缩放。</p></div></section>
+<section class="va-sec"><div class="va-sec-h"><h2>涨停分档</h2><span>按东财行业和前一交易日比，只看集中在哪、散在哪</span></div><div class="va-panel post-content"><div class="va-grid va-grid-wide"><div class="va-stat"><p class="va-stat-k">连续集中（3 个行业）</p><p class="va-stat-v flat"><span class="up"><span style="color:#7b3fe4;font-weight:bold;">汽车零部</span></span></p><p class="va-stat-s">4 只 · 最高 3 板 · 首封 093123 · 同档还有 <span style="color:#7b3fe4;font-weight:bold;">通信设备</span>、<span style="color:#7b3fe4;font-weight:bold;">通用设备</span> · 今天 ≥3 只，前一交易日也 ≥2 只</p></div><div class="va-stat"><p class="va-stat-k">今天集中（4 个行业）</p><p class="va-stat-v flat"><span class="up"><span style="color:#7b3fe4;font-weight:bold;">化学制品</span></span></p><p class="va-stat-s">4 只 · 最高 3 板 · 首封 092502 · 同档还有 <span style="color:#7b3fe4;font-weight:bold;">小金属</span>、<span style="color:#7b3fe4;font-weight:bold;">化学制药</span>、<span style="color:#7b3fe4;font-weight:bold;">金属新材</span> · 今天 ≥3 只，前一交易日没有 ≥2 只</p></div><div class="va-stat"><p class="va-stat-k">零散（1 个行业）</p><p class="va-stat-v flat"><span class="flat"><span style="color:#7b3fe4;font-weight:bold;">软件开发</span></span></p><p class="va-stat-s">2 只 · 最高 4 板 · 首封 092500 · 今天 2 只</p></div></div><p class="va-mini">和 2026-11-30 的东财行业口径对比；档位是按只数的固定规则，不代表能不能持续，也不是推荐。</p></div></section>
+<details class="post-detail">
+<summary>本次输入依据（机器扫描的原始片段）</summary>
+<div class="post-content">
+<p>输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-7c061cd5e8d8bb117b78 · 盘面事实 · 2026-12-01</p>
+<pre tabindex="0"><code>· 涨停家数：226家 → 65家 （↓，转冷）
+</code></pre><p>昨日有效题材覆盖221/226只；仅对已覆盖样本计算延续。显示当日前列题材，并补列最多6条昨日未再涨停题材。 来源：同花顺涨停揭秘；2026-12-01；原因覆盖64/64条；封板时间逐行核对；沪深主板/创业板/科创板，源站编辑归因非公司确认，不含北交所。</p>
+<p>· <span style="color:#e8710a;font-weight:bold;">稀土永磁</span>［昨日覆盖样本未见］涨停7（首板7/连板0）最高1板，首封1354→末封1418；代表：<span style="color:#1a73e8;font-weight:bold;">宁波韵升</span>1板、<span style="color:#1a73e8;font-weight:bold;">天和磁材</span>1板、<span style="color:#1a73e8;font-weight:bold;">北矿科技</span>1板 输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-170559a11279d0d49437 · 盘面事实 · 2026-12-01</p>
+<pre tabindex="0"><code>· 赚钱效应中位数：+9.11% → -0.17% （↓，转冷）
+</code></pre><p>昨日有效题材覆盖221/226只；仅对已覆盖样本计算延续。显示当日前列题材，并补列最多6条昨日未再涨停题材。 来源：同花顺涨停揭秘；2026-12-01；原因覆盖64/64条；封板时间逐行核对；沪深主板/创业板/科创板，源站编辑归因非公司确认，不含北交所。</p>
+<p>· <span style="color:#e8710a;font-weight:bold;">稀土永磁</span>［昨日覆盖样本未见］涨停7（首板7/连板0）最高1板，首封1354→末封1418；代表：<span style="color:#1a73e8;font-weight:bold;">宁波韵升</span>1板、<span style="color:#1a73e8;font-weight:bold;">天和磁材</span>1板、<span style="color:#1a73e8;font-weight:bold;">北矿科技</span>1板 输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-dec49c1c6eb0f09cedf2 · 盘面事实 · 2026-12-01</p>
+<pre tabindex="0"><code>· 1进2 晋级率：35% → 8% （↓，转冷）
+</code></pre><p>昨日有效题材覆盖221/226只；仅对已覆盖样本计算延续。显示当日前列题材，并补列最多6条昨日未再涨停题材。 来源：同花顺涨停揭秘；2026-12-01；原因覆盖64/64条；封板时间逐行核对；沪深主板/创业板/科创板，源站编辑归因非公司确认，不含北交所。</p>
+<p>· <span style="color:#e8710a;font-weight:bold;">稀土永磁</span>［昨日覆盖样本未见］涨停7（首板7/连板0）最高1板，首封1354→末封1418；代表：<span style="color:#1a73e8;font-weight:bold;">宁波韵升</span>1板、<span style="color:#1a73e8;font-weight:bold;">天和磁材</span>1板、<span style="color:#1a73e8;font-weight:bold;">北矿科技</span>1板 输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-fd27c2f3c9f244acde46 · 盘面事实 · 2026-12-01</p>
+<pre tabindex="0"><code>· 炸板率：13% → 37% （↑，转冷）
+</code></pre><p>昨日有效题材覆盖221/226只；仅对已覆盖样本计算延续。显示当日前列题材，并补列最多6条昨日未再涨停题材。 来源：同花顺涨停揭秘；2026-12-01；原因覆盖64/64条；封板时间逐行核对；沪深主板/创业板/科创板，源站编辑归因非公司确认，不含北交所。</p>
+<p>· <span style="color:#e8710a;font-weight:bold;">稀土永磁</span>［昨日覆盖样本未见］涨停7（首板7/连板0）最高1板，首封1354→末封1418；代表：<span style="color:#1a73e8;font-weight:bold;">宁波韵升</span>1板、<span style="color:#1a73e8;font-weight:bold;">天和磁材</span>1板、<span style="color:#1a73e8;font-weight:bold;">北矿科技</span>1板 输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-7d6f6c9bf4b9ecbf890d · 盘面事实 · 2026-12-01</p>
+<pre tabindex="0"><code>· 跌超5%家数：0家 → 24家 （↑，转冷）
+</code></pre><p>昨日有效题材覆盖221/226只；仅对已覆盖样本计算延续。显示当日前列题材，并补列最多6条昨日未再涨停题材。 来源：同花顺涨停揭秘；2026-12-01；原因覆盖64/64条；封板时间逐行核对；沪深主板/创业板/科创板，源站编辑归因非公司确认，不含北交所。</p>
+<p>· <span style="color:#e8710a;font-weight:bold;">稀土永磁</span>［昨日覆盖样本未见］涨停7（首板7/连板0）最高1板，首封1354→末封1418；代表：<span style="color:#1a73e8;font-weight:bold;">宁波韵升</span>1板、<span style="color:#1a73e8;font-weight:bold;">天和磁材</span>1板、<span style="color:#1a73e8;font-weight:bold;">北矿科技</span>1板 输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-213d1e3363be950021a5 · 盘面事实 · 2026-12-01</p>
+<pre tabindex="0"><code>· 稀土永磁［昨日覆盖样本未见］涨停7（首板7/连板0）最高1板，首封1354→末封1418；代表：宁波韵升1板、天和磁材1板、北矿科技1板
+</code></pre><p>昨日有效题材覆盖221/226只；仅对已覆盖样本计算延续。显示当日前列题材，并补列最多6条昨日未再涨停题材。 来源：同花顺涨停揭秘；2026-12-01；原因覆盖64/64条；封板时间逐行核对；沪深主板/创业板/科创板，源站编辑归因非公司确认，不含北交所。</p>
+<p>· <span style="color:#e8710a;font-weight:bold;">稀土永磁</span>［昨日覆盖样本未见］涨停7（首板7/连板0）最高1板，首封1354→末封1418；代表：<span style="color:#1a73e8;font-weight:bold;">宁波韵升</span>1板、<span style="color:#1a73e8;font-weight:bold;">天和磁材</span>1板、<span style="color:#1a73e8;font-weight:bold;">北矿科技</span>1板 输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-d6e897433d403f0b8a8f · 涨停题材原因 · 2026-12-01</p>
+<pre tabindex="0"><code>2026-12-01 涨停题材串热度 TOP：稀土永磁×7、人形机器人×6、合成生物×5、机器人×5、国企改革×4、回购×4、半导体设备×3、华为昇腾×3、回购完成×2、光模块×2、水电×2、央企×2
+</code></pre><p>输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-7a120a52b24f59016a11 · 盘面事实 · 2026-12-01</p>
+<pre tabindex="0"><code>昨日有效题材覆盖221/226只；仅对已覆盖样本计算延续。显示当日前列题材，并补列最多6条昨日未再涨停题材。 来源：同花顺涨停揭秘；2026-12-01；原因覆盖64/64条；封板时间逐行核对；沪深主板/创业板/科创板，源站编辑归因非公司确认，不含北交所。
+</code></pre><p>昨日有效题材覆盖221/226只；仅对已覆盖样本计算延续。显示当日前列题材，并补列最多6条昨日未再涨停题材。 来源：同花顺涨停揭秘；2026-12-01；原因覆盖64/64条；封板时间逐行核对；沪深主板/创业板/科创板，源站编辑归因非公司确认，不含北交所。</p>
+<p>· <span style="color:#e8710a;font-weight:bold;">稀土永磁</span>［昨日覆盖样本未见］涨停7（首板7/连板0）最高1板，首封1354→末封1418；代表：<span style="color:#1a73e8;font-weight:bold;">宁波韵升</span>1板、<span style="color:#1a73e8;font-weight:bold;">天和磁材</span>1板、<span style="color:#1a73e8;font-weight:bold;">北矿科技</span>1板 输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-a722011b38e235988b2a · 盘面事实 · 2026-12-01</p>
+<pre tabindex="0"><code>· 亏钱效应：2026-11-30 涨停的 224 只里，今日跌超 5% 有 24 只（11%）、跌超 7% 有 13 只、跌停 3 只，最差 -13.28%；全市场跌停 16 家
+</code></pre><p>昨日有效题材覆盖221/226只；仅对已覆盖样本计算延续。显示当日前列题材，并补列最多6条昨日未再涨停题材。 来源：同花顺涨停揭秘；2026-12-01；原因覆盖64/64条；封板时间逐行核对；沪深主板/创业板/科创板，源站编辑归因非公司确认，不含北交所。</p>
+<p>· <span style="color:#e8710a;font-weight:bold;">稀土永磁</span>［昨日覆盖样本未见］涨停7（首板7/连板0）最高1板，首封1354→末封1418；代表：<span style="color:#1a73e8;font-weight:bold;">宁波韵升</span>1板、<span style="color:#1a73e8;font-weight:bold;">天和磁材</span>1板、<span style="color:#1a73e8;font-weight:bold;">北矿科技</span>1板 输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-2f0890ee387918264573 · 盘面事实 · 2026-12-01</p>
+<pre tabindex="0"><code>· 人形机器人［扩散中］涨停6（首板3/连板3）最高3板，首封0925→末封1418，炸2；昨日该题材38只涨停，今日仍涨停3只（延续率8%）；代表：飞亚达7天4板、天创股份6天4板、金沃股份2板
+</code></pre><p>昨日有效题材覆盖221/226只；仅对已覆盖样本计算延续。显示当日前列题材，并补列最多6条昨日未再涨停题材。 来源：同花顺涨停揭秘；2026-12-01；原因覆盖64/64条；封板时间逐行核对；沪深主板/创业板/科创板，源站编辑归因非公司确认，不含北交所。</p>
+<p>· <span style="color:#e8710a;font-weight:bold;">稀土永磁</span>［昨日覆盖样本未见］涨停7（首板7/连板0）最高1板，首封1354→末封1418；代表：<span style="color:#1a73e8;font-weight:bold;">宁波韵升</span>1板、<span style="color:#1a73e8;font-weight:bold;">天和磁材</span>1板、<span style="color:#1a73e8;font-weight:bold;">北矿科技</span>1板 输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-489a79cf7ce77c0199db · 盘面事实 · 2026-12-01</p>
+<pre tabindex="0"><code>· 机器人［扩散中］涨停5（首板4/连板1）最高4板，首封0925→末封1343，炸1；昨日该题材10只涨停，今日仍涨停1只（延续率10%）；代表：拓维信息4板、宇晶股份3天2板、司南导航1板
+</code></pre><p>昨日有效题材覆盖221/226只；仅对已覆盖样本计算延续。显示当日前列题材，并补列最多6条昨日未再涨停题材。 来源：同花顺涨停揭秘；2026-12-01；原因覆盖64/64条；封板时间逐行核对；沪深主板/创业板/科创板，源站编辑归因非公司确认，不含北交所。</p>
+<p>· <span style="color:#e8710a;font-weight:bold;">稀土永磁</span>［昨日覆盖样本未见］涨停7（首板7/连板0）最高1板，首封1354→末封1418；代表：<span style="color:#1a73e8;font-weight:bold;">宁波韵升</span>1板、<span style="color:#1a73e8;font-weight:bold;">天和磁材</span>1板、<span style="color:#1a73e8;font-weight:bold;">北矿科技</span>1板 输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-62993a770b4c544fb00c · 盘面事实 · 2026-12-01</p>
+<pre tabindex="0"><code>· 华为昇腾［维持］涨停3（首板0/连板3）最高5板，首封0925，炸2；昨日该题材17只涨停，今日仍涨停2只（延续率12%）；代表：证通电子10天6板、常山北明10天5板、拓维信息4板
+</code></pre><p>昨日有效题材覆盖221/226只；仅对已覆盖样本计算延续。显示当日前列题材，并补列最多6条昨日未再涨停题材。 来源：同花顺涨停揭秘；2026-12-01；原因覆盖64/64条；封板时间逐行核对；沪深主板/创业板/科创板，源站编辑归因非公司确认，不含北交所。</p>
+<p>· <span style="color:#e8710a;font-weight:bold;">稀土永磁</span>［昨日覆盖样本未见］涨停7（首板7/连板0）最高1板，首封1354→末封1418；代表：<span style="color:#1a73e8;font-weight:bold;">宁波韵升</span>1板、<span style="color:#1a73e8;font-weight:bold;">天和磁材</span>1板、<span style="color:#1a73e8;font-weight:bold;">北矿科技</span>1板 输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-7134bfe47341cc20c3e0 · 盘面事实 · 2026-12-01</p>
+<pre tabindex="0"><code>· 关键事件：[最高标]证通电子(5板,计算机设)、[反复开板]北特科技(3板,汽车零部)、[反复开板]金沃股份(2板,通用设备)、[反复开板]金海通(3板,半导体)、[题材首封]常山北明(4板,IT服务Ⅱ)、[题材首封]通化金马(3板,化学制药)、[题材首封]证通电子(5板,计算机设)、[题材首封]拓维信息(4板,软件开发)、[高位断板]中嘉博创(0板,通信服务)、[连板断板]意华股份(0板,通信设备)
+</code></pre><p>昨日有效题材覆盖221/226只；仅对已覆盖样本计算延续。显示当日前列题材，并补列最多6条昨日未再涨停题材。 来源：同花顺涨停揭秘；2026-12-01；原因覆盖64/64条；封板时间逐行核对；沪深主板/创业板/科创板，源站编辑归因非公司确认，不含北交所。</p>
+<p>· <span style="color:#e8710a;font-weight:bold;">稀土永磁</span>［昨日覆盖样本未见］涨停7（首板7/连板0）最高1板，首封1354→末封1418；代表：<span style="color:#1a73e8;font-weight:bold;">宁波韵升</span>1板、<span style="color:#1a73e8;font-weight:bold;">天和磁材</span>1板、<span style="color:#1a73e8;font-weight:bold;">北矿科技</span>1板 输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-3f68b8e48ab870b25bcd · 派生情绪指标 · 2026-12-01</p>
+<pre tabindex="0"><code>· 梯队结构：最高 5 板；5板×1、4板×3、3板×11、2板×6。全市场板位结构连续（注：跨题材，不代表同一题材内部有梯队）
+</code></pre><p>· 情绪周期（⚠️ 这是十日窗口内的<strong>相对</strong>读数，没有绝对含义）：窗口最低点在 2026-11-19（0.03），今天距它第 9 天；当前相对分 0.391，位于十日区间 37% 分位，最近走向：<strong>连续两日转弱</strong>。⚠️「距低点第 N 天」和「正在往上走」是两件事，别混为一谈 输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-a188163543d29a249386 · 派生情绪指标 · 2026-12-01</p>
+<pre tabindex="0"><code>· 情绪周期（⚠️ 这是十日窗口内的**相对**读数，没有绝对含义）：窗口最低点在 2026-11-19（0.03），今天距它第 9 天；当前相对分 0.391，位于十日区间 37% 分位，最近走向：**连续两日转弱**。⚠️「距低点第 N 天」和「正在往上走」是两件事，别混为一谈
+</code></pre><p>· 情绪周期（⚠️ 这是十日窗口内的<strong>相对</strong>读数，没有绝对含义）：窗口最低点在 2026-11-19（0.03），今天距它第 9 天；当前相对分 0.391，位于十日区间 37% 分位，最近走向：<strong>连续两日转弱</strong>。⚠️「距低点第 N 天」和「正在往上走」是两件事，别混为一谈 输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-7f7685994f90e0dfcd79 · 龙虎榜样本 · 2026-12-01</p>
+<pre tabindex="0"><code>席位明细与身份线索（名称线索归类，非确证身份；净额亿）：
+</code></pre><p>机构专用席位参与（东财机构统计，亿；仅名单内样本）： 输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-174635e9b74e53a29a56 · 盘面事实 · 2026-12-01</p>
+<pre tabindex="0"><code>· 全市场宽度[沪深两市（不含北交所）]：1519涨 / 3631跌 / 143平（上涨占比 29%）；两市成交额 18996 亿。涨跌分布[全 A（含北交所，Tushare 降级源），共 5573 只]：涨幅≥5% 186 家、跌超5% 354 家
+</code></pre><p>昨日有效题材覆盖221/226只；仅对已覆盖样本计算延续。显示当日前列题材，并补列最多6条昨日未再涨停题材。 来源：同花顺涨停揭秘；2026-12-01；原因覆盖64/64条；封板时间逐行核对；沪深主板/创业板/科创板，源站编辑归因非公司确认，不含北交所。</p>
+<p>· <span style="color:#e8710a;font-weight:bold;">稀土永磁</span>［昨日覆盖样本未见］涨停7（首板7/连板0）最高1板，首封1354→末封1418；代表：<span style="color:#1a73e8;font-weight:bold;">宁波韵升</span>1板、<span style="color:#1a73e8;font-weight:bold;">天和磁材</span>1板、<span style="color:#1a73e8;font-weight:bold;">北矿科技</span>1板 输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-4a6bb7b479620be5f12e · 盘面事实 · 2026-12-01</p>
+<pre tabindex="0"><code>· 封板质量：涨停 65 家，其中 41 家全天没炸过板（63%）；开盘 5 分钟内封板 25 家；14:30 后才最终封住 6 家；炸过又回封 24 家；平均炸板 2.06 次
+</code></pre><p>昨日有效题材覆盖221/226只；仅对已覆盖样本计算延续。显示当日前列题材，并补列最多6条昨日未再涨停题材。 来源：同花顺涨停揭秘；2026-12-01；原因覆盖64/64条；封板时间逐行核对；沪深主板/创业板/科创板，源站编辑归因非公司确认，不含北交所。</p>
+<p>· <span style="color:#e8710a;font-weight:bold;">稀土永磁</span>［昨日覆盖样本未见］涨停7（首板7/连板0）最高1板，首封1354→末封1418；代表：<span style="color:#1a73e8;font-weight:bold;">宁波韵升</span>1板、<span style="color:#1a73e8;font-weight:bold;">天和磁材</span>1板、<span style="color:#1a73e8;font-weight:bold;">北矿科技</span>1板 输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-a4afb66e45e2f2b4978c · 涨停题材原因 · 2026-12-01</p>
+<pre tabindex="0"><code>来源：同花顺涨停揭秘；2026-12-01；原因覆盖64/64条；封板时间逐行核对；沪深主板/创业板/科创板，源站编辑归因非公司确认，不含北交所。
+</code></pre><p>输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-d69735261dd9dc9b3bf5 · 大赛道 · 2026-12-01</p>
+<pre tabindex="0"><code>大赛道跟踪：当日概念与行业资金流均未取到（东财 clist 被掐且无替代），本分项无板块资金数据可用；资料缺失只说明缺口，不代表市场无该现象。
+</code></pre><p>（口径提示：取数前后参考行情均对应 2026-12-01 收盘；资金流/板块来自当前接口，并非独立历史快照，端点本身的时间戳未单独核实。） 输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-535651f877f6640d4457 · 龙虎榜样本 · 2026-12-01</p>
+<pre tabindex="0"><code>龙虎榜净买额榜（亿，负=净卖）：
+</code></pre><p>机构专用席位参与（东财机构统计，亿；仅名单内样本）： 输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-87151192971729f2afe5 · 龙虎榜样本 · 2026-12-01</p>
+<pre tabindex="0"><code>上榜个股行业分布（Tushare 行业字段，非题材归属）：元器件×3、通信设备×2、软件服务×2、汽车配件×2、食品×1、半导体×1、玻璃×1、化工原料×1
+</code></pre><p>机构专用席位参与（东财机构统计，亿；仅名单内样本）： 输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-a4d4e9442521c5f259c2 · 龙头与历史归档 · 2026-12-01</p>
+<pre tabindex="0"><code>最近 5 份已有历史归档（日期可能不连续，不代表最近五个交易日）：
+</code></pre><p>连板梯队（2026-12-01，共 65 只；以下仅展示前 8 只）：</p>
+<p>最近 5 份已有历史归档（日期可能不连续，不代表最近五个交易日）： 输入片段与引用已核对；数据源正确性及 AI 推断是否成立，未据此得到证明。</p>
+<p>ev-9ac062060e6dda139d3d · 涨停家数 · 2026-12-01</p>
+<pre tabindex="0"><code>涨停家数：65.00 家
+</code></pre><p>当日数据源涨停池中的家数，覆盖范围以该池为准。程序提取的本次输入读数，未重新核实上游行情。</p>
+<p>ev-d606394d78bca3cea7c7 · 涨停池家数 · 2026-12-01</p>
+<pre tabindex="0"><code>2026-12-01 涨停池 65 家
+</code></pre><p>日期取自派生指标。跨日涨停池成员不同；两点比较不代表连续趋势。</p>
+<p>ev-980cb1bd7050daa6d554 · 涨停池家数变化 · 2026-12-01</p>
+<pre tabindex="0"><code>2026-11-30 → 2026-12-01：210 → 65 家，变化 -145 家（后值减前值）
+</code></pre><p>日期取自派生指标。跨日涨停池成员不同；两点比较不代表连续趋势。</p>
+<p>ev-5460b028510d4e0de63a · 1进2 晋级率 · 2026-12-01</p>
+<pre tabindex="0"><code>1进2 晋级率：5.30 %
+</code></pre><p>前一交易日首板样本在当日晋级的比例，非全市场上涨比例。程序提取的本次输入读数，未重新核实上游行情。</p>
+<p>ev-159d4c31b55551668283 · 赚钱效应中位数 · 2026-12-01</p>
+<pre tabindex="0"><code>赚钱效应中位数：-0.17 %
+</code></pre><p>昨日涨停样本中已取得当日表现的涨跌幅中位数，非全市场中位数，也非个人收益。程序提取的本次输入读数，未重新核实上游行情。</p>
+<p>ev-04d7e60727ce7f0e34bd · 炸板率 · 2026-12-01</p>
+<pre tabindex="0"><code>炸板率：36.90 %
+</code></pre><p>当日炸板未回封样本占涨停与炸板尝试样本之和的比例。程序提取的本次输入读数，未重新核实上游行情。</p>
+</div>
+</details>
+<section class="va-promo"><div class="va-promo-head"><h2>把这些数字交给程序算</h2><p>本页所有数字都由揽宝投研计算，文章由它生成后自动发布。点卡片进对应功能。</p></div><div class="va-promo-grid"><div class="va-promo-card"><h3>揽宝投研 V1</h3><p class="va-promo-desc">短线复盘工作台：行情、统计与回测由程序算，AI 只解释材料。</p><div class="va-feat-grid"><a class="va-feat" href="https://a.luckybrother.cc/agent/review" rel="noopener" target="_blank"><span class="va-feat-icon">∑</span><span class="va-feat-body"><b>复盘报告</b><em>情绪、资金、题材、龙虎榜、龙头分五段写再汇总；数字与引用逐条核对，可展开查看依据。</em></span><span class="va-feat-go">打开 →</span></a><a class="va-feat" href="https://a.luckybrother.cc/first-board" rel="noopener" target="_blank"><span class="va-feat-icon">▣</span><span class="va-feat-body"><b>首板分析</b><em>当日首板涨停股 + 涨停原因题材串，客观公开榜单。</em></span><span class="va-feat-go">打开 →</span></a><a class="va-feat" href="https://a.luckybrother.cc/yesterday-ladder" rel="noopener" target="_blank"><span class="va-feat-icon">◎</span><span class="va-feat-body"><b>昨日梯队</b><em>固定前一交易日涨停样本今天的延续、断板与覆盖缺口。</em></span><span class="va-feat-go">打开 →</span></a><a class="va-feat" href="https://a.luckybrother.cc/agent/intraday" rel="noopener" target="_blank"><span class="va-feat-icon">⊙</span><span class="va-feat-body"><b>盘中核验</b><em>把复盘里的观察条件与当天有效快照对照，回答「此前条件是否出现」。</em></span><span class="va-feat-go">打开 →</span></a><a class="va-feat" href="https://a.luckybrother.cc/backtest" rel="noopener" target="_blank"><span class="va-feat-icon">◷</span><span class="va-feat-body"><b>历史统计</b><em>按已有涨停样本看次日表现、封板时间等分组差异，样本偏差如实标注。</em></span><span class="va-feat-go">打开 →</span></a><a class="va-feat" href="https://a.luckybrother.cc/journal" rel="noopener" target="_blank"><span class="va-feat-icon">✎</span><span class="va-feat-body"><b>交易日志</b><em>记录每笔成交与盈亏，按情绪环境和板位分组自查。</em></span><span class="va-feat-go">打开 →</span></a></div></div><div class="va-promo-card"><h3>揽宝投研 V2</h3><p class="va-promo-desc">加上盘中竞价、多空辩论、个股深挖与产业研究，侧栏 10 个栏目放在同一处。</p><div class="va-feat-grid"><a class="va-feat" href="https://a2.luckybrother.cc/watch" rel="noopener" target="_blank"><span class="va-feat-icon">◔</span><span class="va-feat-body"><b>实时动态</b><em>盘中盯持仓与自选、昨日梯队、异动与封板开板，页面开着就自动刷新。</em></span><span class="va-feat-go">打开 →</span></a><a class="va-feat" href="https://a2.luckybrother.cc/watch/intraday" rel="noopener" target="_blank"><span class="va-feat-icon">◑</span><span class="va-feat-body"><b>竞价与盘中</b><em>09:25 竞价强弱 + 六个时点的情绪路径，快照到点自动存。</em></span><span class="va-feat-go">打开 →</span></a><a class="va-feat" href="https://a2.luckybrother.cc/shortline" rel="noopener" target="_blank"><span class="va-feat-icon">◈</span><span class="va-feat-body"><b>情绪复盘</b><em>赚钱效应、晋级率、连板天梯、封板质量、题材事件树，五段分开写再汇总。</em></span><span class="va-feat-go">打开 →</span></a><a class="va-feat" href="https://a2.luckybrother.cc/debate" rel="noopener" target="_blank"><span class="va-feat-icon">⇄</span><span class="va-feat-body"><b>多空辩论</b><em>对照支持与反对的观点，找遗漏的前提、风险与反证。</em></span><span class="va-feat-go">打开 →</span></a><a class="va-feat" href="https://a2.luckybrother.cc/research" rel="noopener" target="_blank"><span class="va-feat-icon">⌕</span><span class="va-feat-body"><b>个股深挖</b><em>A 股、港股、美股：K 线、财报、事件回看，分阶段整理估值与风险。</em></span><span class="va-feat-go">打开 →</span></a><a class="va-feat" href="https://a2.luckybrother.cc/backtest" rel="noopener" target="_blank"><span class="va-feat-icon">↺</span><span class="va-feat-body"><b>回测</b><em>用对话描述规则，历史数据检验，和指数对照出图。</em></span><span class="va-feat-go">打开 →</span></a></div></div></div><div class="va-promo-foot"><p>开源、本机运行：</p><p>揽宝投研 只客观呈现公开数据与榜单，不推荐个股、不预测涨跌、不构成投资建议。</p><p><strong class="va-risk-tag" style="color:#e8710a;font-size:17px;font-weight:bold;">风险警示：</strong>模型输出可能出错，请沿证据链自行核实并独立决策，风险自担。</p></div></section>
+
+            
+
+            
+
+<style>
+   
+  .va-sponsor { margin: 36px 0 24px; padding: 22px 18px; border: 1px solid var(--va-border, #e4e6ea); border-radius: var(--va-radius, 8px); text-align: center; }
+  .va-sponsor-title { font-size: 18px; font-weight: 600; line-height: 1.7; color: var(--va-fg, #16171a); margin: 0 0 8px; }
+  .va-sponsor-desc { font-size: 16px; line-height: 1.85; color: var(--va-muted-fg, #5b606a); margin: 0 0 20px; }
+  .va-sponsor-codes { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; }
+  .va-sponsor-code { flex: 0 1 200px; max-width: 200px; }
+  .va-sponsor-code img { width: 100%; height: auto; display: block; border: 1px solid var(--va-border, #e4e6ea); border-radius: 6px; }
+  .va-sponsor-code b { display: block; font-size: 16px; font-weight: 600; margin-top: 10px; }
+  .va-sponsor-note { font-size: 13.5px; line-height: 1.7; color: var(--va-muted-fg, #5b606a); margin: 20px 0 0; }
+  @media (max-width: 480px) { .va-sponsor-code { flex-basis: 42%; } }
+</style>
+<section class="va-sponsor" aria-label="支持本项目">
+  <p class="va-sponsor-title">如果这篇复盘帮到你，可以请作者喝杯咖啡</p>
+  <p class="va-sponsor-desc">纯自愿，不影响任何功能：本项目完全开源、免费，也没有付费版或解锁内容。</p>
+  <div class="va-sponsor-codes">
+    <div class="va-sponsor-code">
+      <img src="/img/sponsor/alipay-qr.png" alt="支付宝赞赏收款码" loading="lazy">
+      <b>支付宝</b>
+    </div>
+    <div class="va-sponsor-code">
+      <img src="/img/sponsor/wechat-qr.png" alt="微信赞赏收款码" loading="lazy">
+      <b>微信</b>
+    </div>
+  </div>
+  <p class="va-sponsor-note">赞赏只是对已公开内容的鼓励，不构成任何服务承诺、技术支持约定或投资相关往来。本工具不提供投资决策、买卖建议或仓位指令。</p>
+</section>
+
+
+
+            
+
+
+
+
+            
+            </div>
+            
+            
+
+<div class="
+    col-lg-3 col-lg-offset-0
+    col-md-3 col-md-offset-0
+    col-sm-12
+    col-xs-12
+    sidebar-container
+">
+    
+	
+    <section class="visible-md visible-lg">
+	
+        <div class="short-about">
+            
+            <a href="/about">
+               <img src="/img/avatar.png" alt="avatar" style="cursor: pointer" width="80" height="80" />
+            </a>
+            
+            
+                <p>揽宝投研：A 股短线复盘与跟踪工作台。本页的复盘文章由它生成后自动发布。</p>
+            
+           
+           <ul class="list-inline">
+               
+               
+               
+               
+               
+               
+               
+               <li>
+                   <a target="_blank" href="https://github.com/ten2net/vibe-astock">
+                       <span class="fa-stack fa-lg">
+                           <i class="fas fa-circle fa-stack-2x"></i>
+                           <i class="fab fa-github fa-stack-1x fa-inverse"></i>
+                       </span>
+                   </a>
+               </li>
+               
+               
+               
+               
+               
+               
+            
+            
+               
+               
+               
+               
+                </ul>
+            </div>
+    </section>
+	
+    
+    
+    
+    
+    <section>
+        <hr class="hidden-sm hidden-xs">
+        <h5>FEATURED TAGS</h5>
+        <div class="tags">
+            
+            
+               
+            
+               
+            
+               
+                    <a href="/tags/%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98" title="每日复盘">
+                        每日复盘
+                    </a>
+               
+            
+        </div>
+    </section>
+    
+
+    
+    
+    
+    
+    <section>
+        <hr class="hidden-sm hidden-xs">
+        <h5>LAST POSTS</h5>
+        <ul>
+        
+            <li><a href="/post/2026-12-01-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/">12月1日A股复盘：普跌退潮，别抢反弹</a></li>
+        
+            <li><a href="/post/2026-11-30-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/">11月30日A股复盘：普涨发酵，看信号</a></li>
+        
+            <li><a href="/post/2026-11-29-%E6%99%AE%E6%B6%A8%E4%BA%A2%E5%A5%8B%E4%B9%8B%E5%90%8E/">普涨亢奋别追高：接下来三天，盯这五条验证线</a></li>
+        
+            <li><a href="/post/2026-11-27-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/">11月27日A股复盘：普涨亢奋，别追高</a></li>
+        
+            <li><a href="/post/2026-11-26-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/">11月26日A股复盘：普跌却发酵，看信号</a></li>
+        
+        </ul>
+    </section>
+    
+</div>
+
+        </div>
+    </div>
+</article>
+
+
+
+
+<footer>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+                <ul class="list-inline text-center">
+                    
+                    
+                    
+                    
+                    
+
+		            
+                    
+                    
+                    <li>
+                        <a target="_blank" href="https://github.com/ten2net/vibe-astock">
+                            <span class="fa-stack fa-lg">
+                                <i class="fas fa-circle fa-stack-2x"></i>
+                                <i class="fab fa-github fa-stack-1x fa-inverse"></i>
+                            </span>
+                        </a>
+                    </li>
+		            
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+            
+            
+            
+           
+                   <li>
+                       <a href='' rel="alternate" type="application/rss+xml" title="揽宝.复盘" >
+                           <span class="fa-stack fa-lg">
+                               <i class="fas fa-circle fa-stack-2x"></i>
+                               <i class="fas fa-rss fa-stack-1x fa-inverse"></i>
+                           </span>
+                       </a>
+                   </li>
+            
+             </ul>
+		<p class="copyright text-muted">
+                    Copyright &copy; 揽宝.复盘 2026
+                    
+                </p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+
+<script>
+    function loadAsync(u, c) {
+      var d = document, t = 'script',
+          o = d.createElement(t),
+          s = d.getElementsByTagName(t)[0];
+      o.src = u;
+      if (c) { o.addEventListener('load', function (e) { c(null, e); }, false); }
+      s.parentNode.insertBefore(o, s);
+    }
+</script>
+
+
+
+
+
+
+<script>
+    
+    if($('#tag_cloud').length !== 0){
+        loadAsync("/js/jquery.tagcloud.js",function(){
+            $.fn.tagcloud.defaults = {
+                
+                color: {start: '#bbbbee', end: '#0085a1'},
+            };
+            $('#tag_cloud a').tagcloud();
+        })
+    }
+</script>
+
+
+<script>
+    (function() {
+        function updateTagcloudColors() {
+            const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            const startColor = isDark ? '#808080' : '#bbbbee';
+            if($('#tag_cloud').length !== 0 && $.fn.tagcloud) {
+                $.fn.tagcloud.defaults = {
+                    color: {start: startColor, end: '#0085a1'},
+                };
+                $('#tag_cloud a').tagcloud();
+            }
+        }
+
+        
+        $(document).ready(function() {
+            updateTagcloudColors();
+        });
+
+        
+        const observer = new MutationObserver(function(mutations) {
+            mutations.forEach(function(mutation) {
+                if (mutation.attributeName === 'data-theme') {
+                    updateTagcloudColors();
+                }
+            });
+        });
+
+        observer.observe(document.documentElement, {
+            attributes: true,
+            attributeFilter: ['data-theme']
+        });
+    })();
+</script>
+
+
+<script>
+    loadAsync("https://cdn.jsdelivr.net/npm/fastclick@1.0.6/lib/fastclick.min.js", function(){
+        var $nav = document.querySelector("nav");
+        if($nav) FastClick.attach($nav);
+    })
+</script>
+
+
+<script src="/js/theme-toggle.js"></script>
+
+
+
+
+
+
+<script type="text/javascript">
+    function generateCatalog(selector) {
+
+        
+        
+        
+        
+            _containerSelector = 'div.post-container'
+        
+
+        
+        var P = $(_containerSelector), a, n, t, l, i, c;
+        a = P.find('h1,h2,h3,h4,h5,h6');
+
+        
+        $(selector).html('')
+
+        
+        a.each(function () {
+            n = $(this).prop('tagName').toLowerCase();
+            i = "#" + $(this).prop('id');
+            t = $(this).text();
+            c = $('<a href="' + i + '" rel="nofollow" title="' + t + '">' + t + '</a>');
+            l = $('<li class="' + n + '_nav"></li>').append(c);
+            $(selector).append(l);
+        });
+        return true;
+    }
+
+    generateCatalog(".catalog-body");
+
+    
+    $(".catalog-toggle").click((function (e) {
+        e.preventDefault();
+        $('.side-catalog').toggleClass("fold")
+    }))
+
+    
+
+
+    loadAsync("\/js\/jquery.nav.js", function () {
+        $('.catalog-body').onePageNav({
+            currentClass: "active",
+            changeHash: !1,
+            easing: "swing",
+            filter: "",
+            scrollSpeed: 700,
+            scrollOffset: 0,
+            scrollThreshold: .2,
+            begin: null,
+            end: null,
+            scrollChange: null,
+            padding: 80
+        });
+    });
+</script>
+
+
+
+
+
+
+
+</body>
+</html>
