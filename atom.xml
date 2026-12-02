@@ -3,10 +3,18 @@
   <id>https://ten2net.github.io/</id>
   <title>揽宝.复盘</title>
   <subtitle>公开数据 &#43; 程序计算 &#43; 模型解读：每日 A 股复盘，每个数字都可回溯到落盘依据。</subtitle>
-  <updated>2026-12-01T19:41:00+08:00</updated>
+  <updated>2026-12-02T19:39:00+08:00</updated>
   <link rel="self" type="application/atom+xml" href="https://ten2net.github.io/atom.xml" />
   <link rel="alternate" type="text/html" href="https://ten2net.github.io/" />
   <generator uri="https://gohugo.io/" version="hugo">Hugo</generator>
+  <entry>
+    <id>https://ten2net.github.io/post/2026-12-02-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</id>
+    <title>12月2日A股复盘：普涨发酵，看信号</title>
+    <link rel="alternate" type="text/html" href="https://ten2net.github.io/post/2026-12-02-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/" />
+    <published>2026-12-02T19:39:00+08:00</published>
+    <updated>2026-12-02T19:39:00+08:00</updated>
+    <summary type="html">所给涨停样本较前日扩容，前日涨停股样本体感转正且深跌样本很少，封板分歧减弱，最高板位抬升；但低位晋级偏弱，属于样本内热度上行，并非全面强势确认。</summary><category term="每日复盘" />
+  </entry>
   <entry>
     <id>https://ten2net.github.io/post/2026-12-01-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</id>
     <title>12月1日A股复盘：普跌退潮，别抢反弹</title>
@@ -158,13 +166,5 @@
     <published>2026-11-09T16:53:00+08:00</published>
     <updated>2026-11-09T16:53:00+08:00</updated>
     <summary type="html">涨停池较此前交易日扩容，昨日涨停样本反馈偏强，低位晋级尚有表现；炸板分歧较大、高位连板反馈偏弱，定性为低位修复而非全面发酵。</summary><category term="每日复盘" />
-  </entry>
-  <entry>
-    <id>https://ten2net.github.io/post/2026-11-06-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</id>
-    <title>11月6日个股普跌：退潮未完，别急着抢反弹</title>
-    <link rel="alternate" type="text/html" href="https://ten2net.github.io/post/2026-11-06-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/" />
-    <published>2026-11-06T17:26:00+08:00</published>
-    <updated>2026-11-06T17:26:00+08:00</updated>
-    <summary type="html">样本限于编辑归因覆盖且非公司确认的当日涨停、昨日涨停样本与宽度统计，不代表全市场。东方标签、光伏设备与电力样本居前，行业分类不等同概念主线；涨停池收缩、宽度偏弱、中位反馈偏负支持退潮，无法判定多方或空方获胜。</summary><category term="每日复盘" />
   </entry>
 </feed>
