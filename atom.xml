@@ -3,10 +3,18 @@
   <id>https://ten2net.github.io/</id>
   <title>揽宝.复盘</title>
   <subtitle>公开数据 &#43; 程序计算 &#43; 模型解读：每日 A 股复盘，每个数字都可回溯到落盘依据。</subtitle>
-  <updated>2026-12-08T19:40:00+08:00</updated>
+  <updated>2026-12-09T19:41:00+08:00</updated>
   <link rel="self" type="application/atom+xml" href="https://ten2net.github.io/atom.xml" />
   <link rel="alternate" type="text/html" href="https://ten2net.github.io/" />
   <generator uri="https://gohugo.io/" version="hugo">Hugo</generator>
+  <entry>
+    <id>https://ten2net.github.io/post/2026-12-09-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</id>
+    <title>12月9日A股复盘：普跌退潮，别抢反弹</title>
+    <link rel="alternate" type="text/html" href="https://ten2net.github.io/post/2026-12-09-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/" />
+    <published>2026-12-09T19:41:00+08:00</published>
+    <updated>2026-12-09T19:41:00+08:00</updated>
+    <summary type="html">涨停池较对照交易日收缩，前序涨停样本中位转弱，低位晋级回落、深跌与炸板上行；最高梯队反而抬升，盘面是整体降温与高位延续并存，不能据此判定多方或空方获胜。</summary><category term="每日复盘" /><category term="A股复盘" /><category term="情绪周期" /><category term="连板梯队" />
+  </entry>
   <entry>
     <id>https://ten2net.github.io/post/2026-12-08-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</id>
     <title>12月8日A股复盘：普涨发酵，看信号</title>
@@ -22,14 +30,6 @@
     <published>2026-12-07T19:40:00+08:00</published>
     <updated>2026-12-07T19:40:00+08:00</updated>
     <summary type="html">情绪读数自低位回升，涨停样本体验改善，但全市场下跌面仍宽，题材集中偏低，属于修复而非亢奋。</summary><category term="每日复盘" /><category term="A股复盘" /><category term="情绪周期" /><category term="题材轮动" />
-  </entry>
-  <entry>
-    <id>https://ten2net.github.io/post/2026-12-04-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</id>
-    <title>12月4日A股复盘：普跌退潮，别抢反弹</title>
-    <link rel="alternate" type="text/html" href="https://ten2net.github.io/post/2026-12-04-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/" />
-    <published>2026-12-04T19:41:00+08:00</published>
-    <updated>2026-12-04T19:41:00+08:00</updated>
-    <summary type="html">前批涨停样本、最高高度、市场宽度同步转冷，深跌与跌停压力突出，短线情绪定性为退潮；题材结构分散。</summary><category term="每日复盘" /><category term="A股复盘" /><category term="情绪周期" /><category term="题材轮动" />
   </entry>
   <entry>
     <id>https://ten2net.github.io/post/2026-11-29-%E6%99%AE%E6%B6%A8%E4%BA%A2%E5%A5%8B%E4%B9%8B%E5%90%8E/</id>
