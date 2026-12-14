@@ -3,10 +3,18 @@
   <id>https://ten2net.github.io/</id>
   <title>揽宝.复盘</title>
   <subtitle>公开数据 &#43; 程序计算 &#43; 模型解读：每日 A 股复盘，每个数字都可回溯到落盘依据。</subtitle>
-  <updated>2026-12-11T18:19:00+08:00</updated>
+  <updated>2026-12-14T18:21:00+08:00</updated>
   <link rel="self" type="application/atom+xml" href="https://ten2net.github.io/atom.xml" />
   <link rel="alternate" type="text/html" href="https://ten2net.github.io/" />
   <generator uri="https://gohugo.io/" version="hugo">Hugo</generator>
+  <entry>
+    <id>https://ten2net.github.io/post/2026-12-14-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</id>
+    <title>12月14日A股复盘：普涨发酵，看信号</title>
+    <link rel="alternate" type="text/html" href="https://ten2net.github.io/post/2026-12-14-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/" />
+    <published>2026-12-14T18:21:00+08:00</published>
+    <updated>2026-12-14T18:21:00+08:00</updated>
+    <summary type="html">盘面呈现局部活跃与封板分歧并存：昨日涨停样本反馈偏强，晋级样本仍有延续；同时涨停池家数较前批次下降，封板反复和炸板端转冷，题材集中度有限，不能据某方向定性全市场强弱。</summary><category term="每日复盘" /><category term="A股复盘" /><category term="情绪周期" /><category term="连板梯队" />
+  </entry>
   <entry>
     <id>https://ten2net.github.io/post/2026-12-11-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</id>
     <title>12月11日A股复盘：普涨修复，等信号</title>
@@ -158,13 +166,5 @@
     <published>2026-11-12T09:00:00+08:00</published>
     <updated>2026-11-12T09:00:00+08:00</updated>
     <summary type="html">官宣博客上线：介绍这个博客每天发什么、数字怎么来的、怎么订阅，以及它不做什么。</summary><category term="公告" />
-  </entry>
-  <entry>
-    <id>https://ten2net.github.io/post/2026-11-11-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</id>
-    <title>11月11日个股普涨：热度在上，让信号说话</title>
-    <link rel="alternate" type="text/html" href="https://ten2net.github.io/post/2026-11-11-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/" />
-    <published>2026-11-11T23:15:00+08:00</published>
-    <updated>2026-11-11T23:15:00+08:00</updated>
-    <summary type="html">市场宽度偏强，昨日涨停样本反馈仍偏正，深跌与跌停很少；但最高高度、低位晋级和赚钱效应较前日回落，判为发酵中的边际降温，不代表全市场普遍强势。</summary><category term="每日复盘" />
   </entry>
 </feed>
