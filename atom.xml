@@ -3,25 +3,33 @@
   <id>https://ten2net.github.io/</id>
   <title>揽宝.复盘</title>
   <subtitle>公开数据 &#43; 程序计算 &#43; 模型解读：每日 A 股复盘，每个数字都可回溯到落盘依据。</subtitle>
-  <updated>2026-12-15T18:34:00+08:00</updated>
+  <updated>2026-12-21T18:19:00+08:00</updated>
   <link rel="self" type="application/atom+xml" href="https://ten2net.github.io/atom.xml" />
   <link rel="alternate" type="text/html" href="https://ten2net.github.io/" />
   <generator uri="https://gohugo.io/" version="hugo">Hugo</generator>
   <entry>
-    <id>https://ten2net.github.io/post/2026-12-15-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</id>
-    <title>12月15日A股复盘：普跌退潮，别抢反弹</title>
-    <link rel="alternate" type="text/html" href="https://ten2net.github.io/post/2026-12-15-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/" />
-    <published>2026-12-15T18:34:00+08:00</published>
-    <updated>2026-12-15T18:34:00+08:00</updated>
-    <summary type="html">短线样本转弱，定性退潮：沪深市场跌多涨少，涨停池收缩，昨日涨停样本中位数转负，最高板位下移，炸板率处近期偏高位置；局部资金流入与首板活跃仅体现结构分化。</summary><category term="每日复盘" /><category term="A股复盘" /><category term="情绪周期" /><category term="题材轮动" />
+    <id>https://ten2net.github.io/post/2026-12-21-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</id>
+    <title>12月21日A股复盘：普涨发酵，看信号</title>
+    <link rel="alternate" type="text/html" href="https://ten2net.github.io/post/2026-12-21-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/" />
+    <published>2026-12-21T18:19:00+08:00</published>
+    <updated>2026-12-21T18:19:00+08:00</updated>
+    <summary type="html">涨停池覆盖扩大，高位梯队抬升，上一交易日强势样本反馈为正；低位晋级偏冷且题材分散，整体是有分化的发酵，不能判多空胜出。</summary><category term="每日复盘" /><category term="A股复盘" /><category term="情绪周期" /><category term="题材轮动" />
   </entry>
   <entry>
-    <id>https://ten2net.github.io/post/2026-12-14-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</id>
-    <title>12月14日A股复盘：普涨发酵，看信号</title>
-    <link rel="alternate" type="text/html" href="https://ten2net.github.io/post/2026-12-14-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/" />
-    <published>2026-12-14T18:21:00+08:00</published>
-    <updated>2026-12-14T18:21:00+08:00</updated>
-    <summary type="html">盘面呈现局部活跃与封板分歧并存：昨日涨停样本反馈偏强，晋级样本仍有延续；同时涨停池家数较前批次下降，封板反复和炸板端转冷，题材集中度有限，不能据某方向定性全市场强弱。</summary><category term="每日复盘" /><category term="A股复盘" /><category term="情绪周期" /><category term="连板梯队" />
+    <id>https://ten2net.github.io/post/2026-12-18-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</id>
+    <title>12月18日A股复盘：普跌却修复，等信号</title>
+    <link rel="alternate" type="text/html" href="https://ten2net.github.io/post/2026-12-18-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/" />
+    <published>2026-12-18T18:23:00+08:00</published>
+    <updated>2026-12-18T18:23:00+08:00</updated>
+    <summary type="html">昨日涨停样本中位反馈偏暖、涨停池增加且炸板率回落，支持修复；最高高度回落、沪深不含北交所口径上涨占比偏低，不足以认定发酵。</summary><category term="每日复盘" /><category term="A股复盘" /><category term="情绪周期" /><category term="题材轮动" />
+  </entry>
+  <entry>
+    <id>https://ten2net.github.io/post/2026-12-17-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</id>
+    <title>12月17日A股复盘：普涨修复，等信号</title>
+    <link rel="alternate" type="text/html" href="https://ten2net.github.io/post/2026-12-17-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/" />
+    <published>2026-12-17T18:20:00+08:00</published>
+    <updated>2026-12-17T18:20:00+08:00</updated>
+    <summary type="html">样本内情绪修复，隔日强势样本反馈转热、高度抬升；但全市场宽度接近均衡，炸板质量偏分散，题材头部占比有限，方向胜负无法据此判定。</summary><category term="每日复盘" /><category term="A股复盘" /><category term="情绪周期" /><category term="题材轮动" />
   </entry>
   <entry>
     <id>https://ten2net.github.io/post/2026-12-11-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</id>
@@ -158,13 +166,5 @@
     <published>2026-11-13T18:07:00+08:00</published>
     <updated>2026-11-13T18:07:00+08:00</updated>
     <summary type="html">判退潮：赚钱效应中位转冷、最高连板下移，涨停池跨日持平且成员不同；昨日涨停样本深跌与跌停扩散，沪市深市宽度偏弱。派生读数仍处窗口低位，当日回升只作反证线索，低点间隔与回升属不同概念。</summary><category term="每日复盘" />
-  </entry>
-  <entry>
-    <id>https://ten2net.github.io/post/2026-11-12-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</id>
-    <title>11月12日个股普跌：退潮未完，别急着抢反弹</title>
-    <link rel="alternate" type="text/html" href="https://ten2net.github.io/post/2026-11-12-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/" />
-    <published>2026-11-12T17:43:00+08:00</published>
-    <updated>2026-11-12T17:43:00+08:00</updated>
-    <summary type="html">市场宽度偏弱，昨日涨停样本中位数转负，深跌与炸板增加，最高板位却上移，呈高度与广度背离的分化退潮；样本结论不代表所有个股。</summary><category term="每日复盘" />
   </entry>
 </feed>
