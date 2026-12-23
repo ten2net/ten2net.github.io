@@ -3,10 +3,26 @@
   <id>https://ten2net.github.io/</id>
   <title>揽宝.复盘</title>
   <subtitle>公开数据 &#43; 程序计算 &#43; 模型解读：每日 A 股复盘，每个数字都可回溯到落盘依据。</subtitle>
-  <updated>2026-12-21T18:19:00+08:00</updated>
+  <updated>2026-12-23T18:22:00+08:00</updated>
   <link rel="self" type="application/atom+xml" href="https://ten2net.github.io/atom.xml" />
   <link rel="alternate" type="text/html" href="https://ten2net.github.io/" />
   <generator uri="https://gohugo.io/" version="hugo">Hugo</generator>
+  <entry>
+    <id>https://ten2net.github.io/post/2026-12-23-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</id>
+    <title>12月23日A股复盘：普跌却修复，等信号</title>
+    <link rel="alternate" type="text/html" href="https://ten2net.github.io/post/2026-12-23-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/" />
+    <published>2026-12-23T18:22:00+08:00</published>
+    <updated>2026-12-23T18:22:00+08:00</updated>
+    <summary type="html">前日涨停样本表现转热、低位晋级回升且最高连板抬升，但沪深市场不含北交所跌多涨少，中间梯队缺档，整体更像局部修复而非全面发酵。</summary><category term="每日复盘" /><category term="A股复盘" /><category term="情绪周期" /><category term="连板梯队" />
+  </entry>
+  <entry>
+    <id>https://ten2net.github.io/post/2026-12-22-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</id>
+    <title>12月22日A股复盘：普跌退潮，别抢反弹</title>
+    <link rel="alternate" type="text/html" href="https://ten2net.github.io/post/2026-12-22-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/" />
+    <published>2026-12-22T18:21:00+08:00</published>
+    <updated>2026-12-22T18:21:00+08:00</updated>
+    <summary type="html">当日短线样本呈退潮：涨停池与前一交易日涨停反馈转冷，炸板和深亏样本加重，市场宽度偏弱；最高标仍在但梯队跨题材，不能据个别高度否定所统计样本转弱。</summary><category term="每日复盘" /><category term="A股复盘" /><category term="情绪周期" /><category term="题材轮动" />
+  </entry>
   <entry>
     <id>https://ten2net.github.io/post/2026-12-21-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</id>
     <title>12月21日A股复盘：普涨发酵，看信号</title>
@@ -14,22 +30,6 @@
     <published>2026-12-21T18:19:00+08:00</published>
     <updated>2026-12-21T18:19:00+08:00</updated>
     <summary type="html">涨停池覆盖扩大，高位梯队抬升，上一交易日强势样本反馈为正；低位晋级偏冷且题材分散，整体是有分化的发酵，不能判多空胜出。</summary><category term="每日复盘" /><category term="A股复盘" /><category term="情绪周期" /><category term="题材轮动" />
-  </entry>
-  <entry>
-    <id>https://ten2net.github.io/post/2026-12-18-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</id>
-    <title>12月18日A股复盘：普跌却修复，等信号</title>
-    <link rel="alternate" type="text/html" href="https://ten2net.github.io/post/2026-12-18-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/" />
-    <published>2026-12-18T18:23:00+08:00</published>
-    <updated>2026-12-18T18:23:00+08:00</updated>
-    <summary type="html">昨日涨停样本中位反馈偏暖、涨停池增加且炸板率回落，支持修复；最高高度回落、沪深不含北交所口径上涨占比偏低，不足以认定发酵。</summary><category term="每日复盘" /><category term="A股复盘" /><category term="情绪周期" /><category term="题材轮动" />
-  </entry>
-  <entry>
-    <id>https://ten2net.github.io/post/2026-12-17-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</id>
-    <title>12月17日A股复盘：普涨修复，等信号</title>
-    <link rel="alternate" type="text/html" href="https://ten2net.github.io/post/2026-12-17-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/" />
-    <published>2026-12-17T18:20:00+08:00</published>
-    <updated>2026-12-17T18:20:00+08:00</updated>
-    <summary type="html">样本内情绪修复，隔日强势样本反馈转热、高度抬升；但全市场宽度接近均衡，炸板质量偏分散，题材头部占比有限，方向胜负无法据此判定。</summary><category term="每日复盘" /><category term="A股复盘" /><category term="情绪周期" /><category term="题材轮动" />
   </entry>
   <entry>
     <id>https://ten2net.github.io/post/2026-12-11-%E6%AF%8F%E6%97%A5%E5%A4%8D%E7%9B%98/</id>
